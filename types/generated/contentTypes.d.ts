@@ -497,7 +497,12 @@ export interface ApiBlogBlog extends Struct.CollectionTypeSchema {
     blogTitle: Schema.Attribute.Text;
     brandstorySyncId: Schema.Attribute.String & Schema.Attribute.Unique;
     contentSection: Schema.Attribute.DynamicZone<
-      ['element.blog-content', 'element.blog-image', 'industry-reports.table']
+      [
+        'element.blog-content',
+        'element.blog-image',
+        'industry-reports.table',
+        'section.blog-better-block',
+      ]
     >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &

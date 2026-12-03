@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_section_blog_better_blocks",
+  "info": {
+    "displayName": "blogCKEditor"
+  },
+  "options": {},
+  "attributes": {
+    "content": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      }
+    }
+  },
+  "config": {}
+}

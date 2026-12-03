@@ -41,7 +41,8 @@
       "components": [
         "element.blog-content",
         "element.blog-image",
-        "industry-reports.table"
+        "industry-reports.table",
+        "section.blog-better-block"
       ]
     },
     "blogQuote": {

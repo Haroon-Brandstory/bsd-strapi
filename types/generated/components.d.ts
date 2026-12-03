@@ -846,6 +846,22 @@ export interface SectionBanner extends Struct.ComponentSchema {
   };
 }
 
+export interface SectionBlogBetterBlock extends Struct.ComponentSchema {
+  collectionName: 'components_section_blog_better_blocks';
+  info: {
+    displayName: 'blogCKEditor';
+  };
+  attributes: {
+    content: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
 export interface SectionCardSlider extends Struct.ComponentSchema {
   collectionName: 'components_section_card_sliders';
   info: {
@@ -1370,6 +1386,7 @@ declare module '@strapi/strapi' {
       'section.accordion2': SectionAccordion2;
       'section.adv': SectionAdv;
       'section.banner': SectionBanner;
+      'section.blog-better-block': SectionBlogBetterBlock;
       'section.card-slider': SectionCardSlider;
       'section.case-approach': SectionCaseApproach;
       'section.case-banner': SectionCaseBanner;

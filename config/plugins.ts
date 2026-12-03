@@ -7,4 +7,8 @@ export default () => ({
       cronSchedule: '0 */3 * * *',
     },
   },
+  // CKEditor 5 custom field — paste tables from Google Docs via PasteFromOffice.
+  ckeditor5: {
+    enabled: true,
+  },
 });
