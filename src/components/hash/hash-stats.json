@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_hash_hash_stats",
+  "info": {
+    "displayName": "Hash-Stats"
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "component",
+      "component": "hash.hash-stat-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

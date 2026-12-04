@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_hash_hash_neighborhood_items",
+  "info": {
+    "displayName": "Hash-Neighborhood-Item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "linkLabel": {
+      "type": "string"
+    },
+    "linkUrl": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

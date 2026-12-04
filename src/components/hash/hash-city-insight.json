@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_hash_hash_city_insights",
+  "info": {
+    "displayName": "Hash-City-Insight"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "source": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

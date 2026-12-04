@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_hash_hash_card_items",
+  "info": {
+    "displayName": "Hash-Card-Item"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "label": {
+      "type": "string"
+    },
+    "outcome": {
+      "type": "string"
+    },
+    "iconText": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

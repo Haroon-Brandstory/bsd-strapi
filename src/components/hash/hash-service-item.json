@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_hash_hash_service_items",
+  "info": {
+    "displayName": "Hash-Service-Item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "outcome": {
+      "type": "string"
+    },
+    "outcomeDetail": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

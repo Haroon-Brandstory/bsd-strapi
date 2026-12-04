@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_hash_hash_relay_steps",
+  "info": {
+    "displayName": "Hash-Relay-Step"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

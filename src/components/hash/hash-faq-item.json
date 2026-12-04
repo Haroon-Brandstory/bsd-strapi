@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_hash_hash_faq_items",
+  "info": {
+    "displayName": "Hash-Faq-Item"
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "string"
+    },
+    "answer": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

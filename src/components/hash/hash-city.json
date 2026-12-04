@@ -1,0 +1,46 @@
+{
+  "collectionName": "components_hash_hash_cities",
+  "info": {
+    "displayName": "Hash-City"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "orangeText": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "blocks"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "insights": {
+      "type": "component",
+      "component": "hash.hash-city-insight",
+      "repeatable": true
+    },
+    "boroughsEyebrow": {
+      "type": "string"
+    },
+    "boroughsTitle": {
+      "type": "string"
+    },
+    "boroughsIntro": {
+      "type": "blocks"
+    },
+    "boroughs": {
+      "type": "component",
+      "component": "hash.hash-borough-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

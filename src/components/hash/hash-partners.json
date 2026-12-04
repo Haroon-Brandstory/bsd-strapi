@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_hash_hash_partners",
+  "info": {
+    "displayName": "Hash-Partners"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "logos": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_hash_hash_relay_scenarios",
+  "info": {
+    "displayName": "Hash-Relay-Scenario"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "steps": {
+      "type": "component",
+      "component": "hash.hash-relay-step",
+      "repeatable": true
+    },
+    "outcomeTitle": {
+      "type": "string"
+    },
+    "outcomeText": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

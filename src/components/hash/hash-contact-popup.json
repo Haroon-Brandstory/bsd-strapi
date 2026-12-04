@@ -1,0 +1,71 @@
+{
+  "collectionName": "components_hash_hash_contact_popups",
+  "info": {
+    "displayName": "Hash-Contact-Popup"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "emailLabel": {
+      "type": "string"
+    },
+    "emailPlaceholder": {
+      "type": "string"
+    },
+    "phoneLabel": {
+      "type": "string"
+    },
+    "phonePlaceholder": {
+      "type": "string"
+    },
+    "websiteLabel": {
+      "type": "string"
+    },
+    "websitePlaceholder": {
+      "type": "string"
+    },
+    "goalLabel": {
+      "type": "string"
+    },
+    "goalPlaceholder": {
+      "type": "string"
+    },
+    "priorities": {
+      "type": "component",
+      "component": "hash.hash-text-item",
+      "repeatable": true
+    },
+    "buttonLabel": {
+      "type": "string"
+    },
+    "note": {
+      "type": "text"
+    },
+    "phoneNote": {
+      "type": "string"
+    },
+    "contactEmail": {
+      "type": "email"
+    },
+    "contactPhone": {
+      "type": "string"
+    },
+    "emailSubject": {
+      "type": "string"
+    },
+    "openDelayMs": {
+      "type": "integer",
+      "default": 12000,
+      "min": 0
+    }
+  },
+  "config": {}
+}

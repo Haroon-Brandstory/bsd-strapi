@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_hash_hash_table_rows",
+  "info": {
+    "displayName": "Hash-Table-Row"
+  },
+  "options": {},
+  "attributes": {
+    "col1": {
+      "type": "string"
+    },
+    "col2": {
+      "type": "string"
+    },
+    "col3": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

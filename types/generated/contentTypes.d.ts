@@ -743,6 +743,7 @@ export interface ApiLocationPageLocationPage
     sections: Schema.Attribute.DynamicZone<
       [
         'section.banner',
+        'section.banner-consultation',
         'section.testimonials',
         'section.services-sec',
         'section.outcome',
@@ -765,6 +766,23 @@ export interface ApiLocationPageLocationPage
         'section.industry-results',
         'section.team-performance',
         'section.reviews-cta',
+        'hash.hash-hero',
+        'hash.hash-stats',
+        'hash.hash-partners',
+        'hash.hash-seo-gaps',
+        'hash.hash-results',
+        'hash.hash-services',
+        'hash.hash-search-intent',
+        'hash.hash-process',
+        'hash.hash-industries',
+        'hash.hash-city',
+        'hash.hash-team',
+        'hash.hash-google-reviews',
+        'hash.hash-pricing',
+        'hash.hash-consultation',
+        'hash.hash-faq',
+        'hash.hash-closing-cta',
+        'hash.hash-contact-popup',
       ]
     >;
     seodescription: Schema.Attribute.String;

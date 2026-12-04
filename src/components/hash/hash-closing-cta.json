@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_hash_hash_closing_ctas",
+  "info": {
+    "displayName": "Hash-Closing-Cta"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "buttonLabel": {
+      "type": "string"
+    },
+    "buttonUrl": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

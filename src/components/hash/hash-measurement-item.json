@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_hash_hash_measurement_items",
+  "info": {
+    "displayName": "Hash-Measurement-Item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "points": {
+      "type": "component",
+      "component": "hash.hash-text-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

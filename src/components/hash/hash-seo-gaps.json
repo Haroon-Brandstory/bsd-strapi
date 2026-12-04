@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_hash_hash_seo_gaps",
+  "info": {
+    "displayName": "Hash-Seo-Gaps"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "orangeText": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "blocks"
+    },
+    "cards": {
+      "type": "component",
+      "component": "hash.hash-card-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

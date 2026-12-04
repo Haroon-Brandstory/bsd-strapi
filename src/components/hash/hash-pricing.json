@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_hash_hash_pricings",
+  "info": {
+    "displayName": "Hash-Pricing"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "orangeText": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "blocks"
+    },
+    "buttonLabel": {
+      "type": "string"
+    },
+    "buttonUrl": {
+      "type": "string"
+    },
+    "factors": {
+      "type": "component",
+      "component": "hash.hash-pricing-factor",
+      "repeatable": true
+    },
+    "note": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

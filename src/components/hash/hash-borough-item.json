@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_hash_hash_borough_items",
+  "info": {
+    "displayName": "Hash-Borough-Item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "neighborhoods": {
+      "type": "component",
+      "component": "hash.hash-neighborhood-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

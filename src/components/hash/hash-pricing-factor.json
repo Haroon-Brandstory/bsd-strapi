@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_hash_hash_pricing_factors",
+  "info": {
+    "displayName": "Hash-Pricing-Factor"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

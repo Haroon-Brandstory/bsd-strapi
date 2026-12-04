@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_hash_hash_review_cards",
+  "info": {
+    "displayName": "Hash-Review-Card"
+  },
+  "options": {},
+  "attributes": {
+    "quote": {
+      "type": "text"
+    },
+    "author": {
+      "type": "string"
+    },
+    "sourceLabel": {
+      "type": "string"
+    },
+    "sourceUrl": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

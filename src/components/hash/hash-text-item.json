@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_hash_hash_text_items",
+  "info": {
+    "displayName": "Hash-Text-Item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_hash_hash_teams",
+  "info": {
+    "displayName": "Hash-Team"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "orangeText": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "blocks"
+    },
+    "relayIntro": {
+      "type": "blocks"
+    },
+    "scenarios": {
+      "type": "component",
+      "component": "hash.hash-relay-scenario",
+      "repeatable": true
+    },
+    "promisesHeading": {
+      "type": "string"
+    },
+    "promises": {
+      "type": "component",
+      "component": "hash.hash-promise-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

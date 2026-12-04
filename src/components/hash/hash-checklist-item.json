@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_hash_hash_checklist_items",
+  "info": {
+    "displayName": "Hash-Checklist-Item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

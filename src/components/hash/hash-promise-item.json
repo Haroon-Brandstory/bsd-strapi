@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_hash_hash_promise_items",
+  "info": {
+    "displayName": "Hash-Promise-Item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "orangeText": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

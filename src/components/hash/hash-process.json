@@ -1,0 +1,70 @@
+{
+  "collectionName": "components_hash_hash_processes",
+  "info": {
+    "displayName": "Hash-Process"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "orangeText": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "text"
+    },
+    "steps": {
+      "type": "component",
+      "component": "hash.hash-step-item",
+      "repeatable": true
+    },
+    "timelineLabel": {
+      "type": "string"
+    },
+    "timelineTitle": {
+      "type": "string"
+    },
+    "weeks": {
+      "type": "component",
+      "component": "hash.hash-week-item",
+      "repeatable": true
+    },
+    "note": {
+      "type": "text"
+    },
+    "measurementTitle": {
+      "type": "string"
+    },
+    "measurementEyebrow": {
+      "type": "string"
+    },
+    "measurementIntro": {
+      "type": "blocks"
+    },
+    "measurementCaption": {
+      "type": "string"
+    },
+    "measurementCol1": {
+      "type": "string"
+    },
+    "measurementCol2": {
+      "type": "string"
+    },
+    "measurementCol3": {
+      "type": "string"
+    },
+    "reportingExample": {
+      "type": "blocks"
+    },
+    "measurements": {
+      "type": "component",
+      "component": "hash.hash-measurement-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

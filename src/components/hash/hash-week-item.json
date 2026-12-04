@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_hash_hash_week_items",
+  "info": {
+    "displayName": "Hash-Week-Item"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

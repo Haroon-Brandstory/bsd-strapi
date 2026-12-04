@@ -1,0 +1,56 @@
+{
+  "collectionName": "components_hash_hash_heroes",
+  "info": {
+    "displayName": "Hash-Hero"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "orangeText": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "blocks"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "buttons": {
+      "type": "component",
+      "component": "hash.hash-button",
+      "repeatable": true
+    },
+    "consultationEyebrow": {
+      "type": "string"
+    },
+    "consultationTitle": {
+      "type": "string"
+    },
+    "consultationDescription": {
+      "type": "text"
+    },
+    "consultationItems": {
+      "type": "component",
+      "component": "hash.hash-checklist-item",
+      "repeatable": true
+    },
+    "consultationButtonLabel": {
+      "type": "string"
+    },
+    "consultationButtonUrl": {
+      "type": "string"
+    },
+    "consultationNote": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

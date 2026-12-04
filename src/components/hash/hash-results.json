@@ -1,0 +1,52 @@
+{
+  "collectionName": "components_hash_hash_results",
+  "info": {
+    "displayName": "Hash-Results"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "orangeText": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "blocks"
+    },
+    "featuredEyebrow": {
+      "type": "string"
+    },
+    "featuredTitle": {
+      "type": "string"
+    },
+    "featuredDescription": {
+      "type": "blocks"
+    },
+    "featuredButtonLabel": {
+      "type": "string"
+    },
+    "featuredButtonUrl": {
+      "type": "string"
+    },
+    "featuredImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "cards": {
+      "type": "component",
+      "component": "hash.hash-result-card",
+      "repeatable": true
+    },
+    "note": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

@@ -401,6 +401,16 @@ export interface ElementTestimonials extends Struct.ComponentSchema {
   };
 }
 
+export interface ElementTextItem extends Struct.ComponentSchema {
+  collectionName: 'components_element_text_items';
+  info: {
+    displayName: 'textItem';
+  };
+  attributes: {
+    text: Schema.Attribute.String;
+  };
+}
+
 export interface ElementWeekItem extends Struct.ComponentSchema {
   collectionName: 'components_element_week_items';
   info: {
@@ -411,6 +421,560 @@ export interface ElementWeekItem extends Struct.ComponentSchema {
     label: Schema.Attribute.String;
     para: Schema.Attribute.Blocks;
     theme: Schema.Attribute.Enumeration<['red', 'yellow', 'blue', 'green']>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashBoroughItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_borough_items';
+  info: {
+    displayName: 'Hash-Borough-Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Blocks;
+    neighborhoods: Schema.Attribute.Component<
+      'hash.hash-neighborhood-item',
+      true
+    >;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashButton extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_buttons';
+  info: {
+    displayName: 'Hash-Button';
+  };
+  attributes: {
+    buttonLabel: Schema.Attribute.String;
+    buttonUrl: Schema.Attribute.String;
+    variant: Schema.Attribute.Enumeration<['primary', 'outline']> &
+      Schema.Attribute.DefaultTo<'primary'>;
+  };
+}
+
+export interface HashHashCardItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_card_items';
+  info: {
+    displayName: 'Hash-Card-Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Blocks;
+    iconText: Schema.Attribute.String;
+    label: Schema.Attribute.String;
+    number: Schema.Attribute.String;
+    outcome: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashChecklistItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_checklist_items';
+  info: {
+    displayName: 'Hash-Checklist-Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Blocks;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashCity extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_cities';
+  info: {
+    displayName: 'Hash-City';
+  };
+  attributes: {
+    boroughs: Schema.Attribute.Component<'hash.hash-borough-item', true>;
+    boroughsEyebrow: Schema.Attribute.String;
+    boroughsIntro: Schema.Attribute.Blocks;
+    boroughsTitle: Schema.Attribute.String;
+    eyebrow: Schema.Attribute.String;
+    image: Schema.Attribute.Media<'images'>;
+    insights: Schema.Attribute.Component<'hash.hash-city-insight', true>;
+    intro: Schema.Attribute.Blocks;
+    orangeText: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashCityInsight extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_city_insights';
+  info: {
+    displayName: 'Hash-City-Insight';
+  };
+  attributes: {
+    description: Schema.Attribute.Blocks;
+    source: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashClosingCta extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_closing_ctas';
+  info: {
+    displayName: 'Hash-Closing-Cta';
+  };
+  attributes: {
+    buttonLabel: Schema.Attribute.String;
+    buttonUrl: Schema.Attribute.String;
+    description: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashConsultation extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_consultations';
+  info: {
+    displayName: 'Hash-Consultation';
+  };
+  attributes: {
+    buttonLabel: Schema.Attribute.String;
+    buttonUrl: Schema.Attribute.String;
+    eyebrow: Schema.Attribute.String;
+    intro: Schema.Attribute.Blocks;
+    items: Schema.Attribute.Component<'hash.hash-checklist-item', true>;
+    orangeText: Schema.Attribute.String;
+    tableHeaders: Schema.Attribute.Component<'hash.hash-table-row', false>;
+    tableRows: Schema.Attribute.Component<'hash.hash-table-row', true>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashContactPopup extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_contact_popups';
+  info: {
+    displayName: 'Hash-Contact-Popup';
+  };
+  attributes: {
+    buttonLabel: Schema.Attribute.String;
+    contactEmail: Schema.Attribute.Email;
+    contactPhone: Schema.Attribute.String;
+    description: Schema.Attribute.Text;
+    emailLabel: Schema.Attribute.String;
+    emailPlaceholder: Schema.Attribute.String;
+    emailSubject: Schema.Attribute.String;
+    eyebrow: Schema.Attribute.String;
+    goalLabel: Schema.Attribute.String;
+    goalPlaceholder: Schema.Attribute.String;
+    note: Schema.Attribute.Text;
+    openDelayMs: Schema.Attribute.Integer &
+      Schema.Attribute.SetMinMax<
+        {
+          min: 0;
+        },
+        number
+      > &
+      Schema.Attribute.DefaultTo<12000>;
+    phoneLabel: Schema.Attribute.String;
+    phoneNote: Schema.Attribute.String;
+    phonePlaceholder: Schema.Attribute.String;
+    priorities: Schema.Attribute.Component<'hash.hash-text-item', true>;
+    title: Schema.Attribute.String;
+    websiteLabel: Schema.Attribute.String;
+    websitePlaceholder: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashFaq extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_faqs';
+  info: {
+    displayName: 'Hash-Faq';
+  };
+  attributes: {
+    eyebrow: Schema.Attribute.String;
+    intro: Schema.Attribute.Blocks;
+    items: Schema.Attribute.Component<'hash.hash-faq-item', true>;
+    orangeText: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashFaqItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_faq_items';
+  info: {
+    displayName: 'Hash-Faq-Item';
+  };
+  attributes: {
+    answer: Schema.Attribute.Blocks;
+    question: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashGoogleReviews extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_google_reviews';
+  info: {
+    displayName: 'Hash-Google-Reviews';
+  };
+  attributes: {
+    ctaButtonLabel: Schema.Attribute.String;
+    ctaButtonUrl: Schema.Attribute.String;
+    ctaDescription: Schema.Attribute.Blocks;
+    ctaTitle: Schema.Attribute.String;
+    ratingLabel: Schema.Attribute.String;
+    ratingValue: Schema.Attribute.String;
+    reviews: Schema.Attribute.Component<'hash.hash-review-card', true>;
+    reviewsCount: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashHero extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_heroes';
+  info: {
+    displayName: 'Hash-Hero';
+  };
+  attributes: {
+    buttons: Schema.Attribute.Component<'hash.hash-button', true>;
+    consultationButtonLabel: Schema.Attribute.String;
+    consultationButtonUrl: Schema.Attribute.String;
+    consultationDescription: Schema.Attribute.Text;
+    consultationEyebrow: Schema.Attribute.String;
+    consultationItems: Schema.Attribute.Component<
+      'hash.hash-checklist-item',
+      true
+    >;
+    consultationNote: Schema.Attribute.Text;
+    consultationTitle: Schema.Attribute.String;
+    description: Schema.Attribute.Text;
+    eyebrow: Schema.Attribute.String;
+    heading: Schema.Attribute.String;
+    intro: Schema.Attribute.Blocks;
+    orangeText: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashIndustries extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_industries';
+  info: {
+    displayName: 'Hash-Industries';
+  };
+  attributes: {
+    eyebrow: Schema.Attribute.String;
+    intro: Schema.Attribute.Blocks;
+    items: Schema.Attribute.Component<'hash.hash-text-item', true>;
+    orangeText: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashMeasurementItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_measurement_items';
+  info: {
+    displayName: 'Hash-Measurement-Item';
+  };
+  attributes: {
+    points: Schema.Attribute.Component<'hash.hash-text-item', true>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashNeighborhoodItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_neighborhood_items';
+  info: {
+    displayName: 'Hash-Neighborhood-Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Blocks;
+    linkLabel: Schema.Attribute.String;
+    linkUrl: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashPartners extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_partners';
+  info: {
+    displayName: 'Hash-Partners';
+  };
+  attributes: {
+    label: Schema.Attribute.String;
+    logos: Schema.Attribute.Media<'images', true>;
+    text: Schema.Attribute.Text;
+  };
+}
+
+export interface HashHashPricing extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_pricings';
+  info: {
+    displayName: 'Hash-Pricing';
+  };
+  attributes: {
+    buttonLabel: Schema.Attribute.String;
+    buttonUrl: Schema.Attribute.String;
+    eyebrow: Schema.Attribute.String;
+    factors: Schema.Attribute.Component<'hash.hash-pricing-factor', true>;
+    intro: Schema.Attribute.Blocks;
+    note: Schema.Attribute.Blocks;
+    orangeText: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashPricingFactor extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_pricing_factors';
+  info: {
+    displayName: 'Hash-Pricing-Factor';
+  };
+  attributes: {
+    description: Schema.Attribute.Blocks;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashProcess extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_processes';
+  info: {
+    displayName: 'Hash-Process';
+  };
+  attributes: {
+    eyebrow: Schema.Attribute.String;
+    intro: Schema.Attribute.Text;
+    measurementCaption: Schema.Attribute.String;
+    measurementCol1: Schema.Attribute.String;
+    measurementCol2: Schema.Attribute.String;
+    measurementCol3: Schema.Attribute.String;
+    measurementEyebrow: Schema.Attribute.String;
+    measurementIntro: Schema.Attribute.Blocks;
+    measurements: Schema.Attribute.Component<
+      'hash.hash-measurement-item',
+      true
+    >;
+    measurementTitle: Schema.Attribute.String;
+    note: Schema.Attribute.Text;
+    orangeText: Schema.Attribute.String;
+    reportingExample: Schema.Attribute.Blocks;
+    steps: Schema.Attribute.Component<'hash.hash-step-item', true>;
+    timelineLabel: Schema.Attribute.String;
+    timelineTitle: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+    weeks: Schema.Attribute.Component<'hash.hash-week-item', true>;
+  };
+}
+
+export interface HashHashPromiseItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_promise_items';
+  info: {
+    displayName: 'Hash-Promise-Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Blocks;
+    orangeText: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashRelayScenario extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_relay_scenarios';
+  info: {
+    displayName: 'Hash-Relay-Scenario';
+  };
+  attributes: {
+    label: Schema.Attribute.String;
+    outcomeText: Schema.Attribute.Blocks;
+    outcomeTitle: Schema.Attribute.String;
+    steps: Schema.Attribute.Component<'hash.hash-relay-step', true>;
+  };
+}
+
+export interface HashHashRelayStep extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_relay_steps';
+  info: {
+    displayName: 'Hash-Relay-Step';
+  };
+  attributes: {
+    description: Schema.Attribute.Blocks;
+    number: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashResultCard extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_result_cards';
+  info: {
+    displayName: 'Hash-Result-Card';
+  };
+  attributes: {
+    buttonLabel: Schema.Attribute.String;
+    buttonUrl: Schema.Attribute.String;
+    description: Schema.Attribute.Text;
+    industry: Schema.Attribute.String;
+    metric: Schema.Attribute.String;
+    metricLabel: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashResults extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_results';
+  info: {
+    displayName: 'Hash-Results';
+  };
+  attributes: {
+    cards: Schema.Attribute.Component<'hash.hash-result-card', true>;
+    eyebrow: Schema.Attribute.String;
+    featuredButtonLabel: Schema.Attribute.String;
+    featuredButtonUrl: Schema.Attribute.String;
+    featuredDescription: Schema.Attribute.Blocks;
+    featuredEyebrow: Schema.Attribute.String;
+    featuredImage: Schema.Attribute.Media<'images'>;
+    featuredTitle: Schema.Attribute.String;
+    intro: Schema.Attribute.Blocks;
+    note: Schema.Attribute.Text;
+    orangeText: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashReviewCard extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_review_cards';
+  info: {
+    displayName: 'Hash-Review-Card';
+  };
+  attributes: {
+    author: Schema.Attribute.String;
+    quote: Schema.Attribute.Text;
+    sourceLabel: Schema.Attribute.String;
+    sourceUrl: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashSearchIntent extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_search_intents';
+  info: {
+    displayName: 'Hash-Search-Intent';
+  };
+  attributes: {
+    eyebrow: Schema.Attribute.String;
+    intro: Schema.Attribute.Blocks;
+    items: Schema.Attribute.Component<'hash.hash-card-item', true>;
+    orangeText: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashSeoGaps extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_seo_gaps';
+  info: {
+    displayName: 'Hash-Seo-Gaps';
+  };
+  attributes: {
+    cards: Schema.Attribute.Component<'hash.hash-card-item', true>;
+    eyebrow: Schema.Attribute.String;
+    intro: Schema.Attribute.Blocks;
+    orangeText: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashServiceItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_service_items';
+  info: {
+    displayName: 'Hash-Service-Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Blocks;
+    outcome: Schema.Attribute.String;
+    outcomeDetail: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashServices extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_services';
+  info: {
+    displayName: 'Hash-Services';
+  };
+  attributes: {
+    eyebrow: Schema.Attribute.String;
+    intro: Schema.Attribute.Blocks;
+    items: Schema.Attribute.Component<'hash.hash-service-item', true>;
+    orangeText: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashStatItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_stat_items';
+  info: {
+    displayName: 'Hash-Stat-Item';
+  };
+  attributes: {
+    label: Schema.Attribute.String;
+    value: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashStats extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_stats';
+  info: {
+    displayName: 'Hash-Stats';
+  };
+  attributes: {
+    items: Schema.Attribute.Component<'hash.hash-stat-item', true>;
+  };
+}
+
+export interface HashHashStepItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_step_items';
+  info: {
+    displayName: 'Hash-Step-Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    number: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashTableRow extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_table_rows';
+  info: {
+    displayName: 'Hash-Table-Row';
+  };
+  attributes: {
+    col1: Schema.Attribute.String;
+    col2: Schema.Attribute.String;
+    col3: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashTeam extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_teams';
+  info: {
+    displayName: 'Hash-Team';
+  };
+  attributes: {
+    eyebrow: Schema.Attribute.String;
+    intro: Schema.Attribute.Blocks;
+    orangeText: Schema.Attribute.String;
+    promises: Schema.Attribute.Component<'hash.hash-promise-item', true>;
+    promisesHeading: Schema.Attribute.String;
+    relayIntro: Schema.Attribute.Blocks;
+    scenarios: Schema.Attribute.Component<'hash.hash-relay-scenario', true>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashTextItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_text_items';
+  info: {
+    displayName: 'Hash-Text-Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Blocks;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface HashHashWeekItem extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_week_items';
+  info: {
+    displayName: 'Hash-Week-Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    label: Schema.Attribute.String;
     title: Schema.Attribute.String;
   };
 }
@@ -843,6 +1407,27 @@ export interface SectionBanner extends Struct.ComponentSchema {
     orangeText: Schema.Attribute.String;
     sectionHeading: Schema.Attribute.String;
     stats: Schema.Attribute.Component<'element.stat-item', true>;
+  };
+}
+
+export interface SectionBannerConsultation extends Struct.ComponentSchema {
+  collectionName: 'components_section_banner_consultations';
+  info: {
+    displayName: 'BannerConsultation';
+  };
+  attributes: {
+    bannerPara: Schema.Attribute.Blocks;
+    buttons: Schema.Attribute.Component<'element.button', true>;
+    cardButton: Schema.Attribute.Component<'element.button', false>;
+    cardDescription: Schema.Attribute.Text;
+    cardEyebrow: Schema.Attribute.String;
+    cardHeading: Schema.Attribute.String;
+    cardItems: Schema.Attribute.Component<'element.text-item', true>;
+    caseStudyLabel: Schema.Attribute.String;
+    caseStudyUrl: Schema.Attribute.String;
+    orangeText: Schema.Attribute.String;
+    phoneText: Schema.Attribute.String;
+    sectionHeading: Schema.Attribute.String;
   };
 }
 
@@ -1355,7 +1940,45 @@ declare module '@strapi/strapi' {
       'element.table-row': ElementTableRow;
       'element.tabs': ElementTabs;
       'element.testimonials': ElementTestimonials;
+      'element.text-item': ElementTextItem;
       'element.week-item': ElementWeekItem;
+      'hash.hash-borough-item': HashHashBoroughItem;
+      'hash.hash-button': HashHashButton;
+      'hash.hash-card-item': HashHashCardItem;
+      'hash.hash-checklist-item': HashHashChecklistItem;
+      'hash.hash-city': HashHashCity;
+      'hash.hash-city-insight': HashHashCityInsight;
+      'hash.hash-closing-cta': HashHashClosingCta;
+      'hash.hash-consultation': HashHashConsultation;
+      'hash.hash-contact-popup': HashHashContactPopup;
+      'hash.hash-faq': HashHashFaq;
+      'hash.hash-faq-item': HashHashFaqItem;
+      'hash.hash-google-reviews': HashHashGoogleReviews;
+      'hash.hash-hero': HashHashHero;
+      'hash.hash-industries': HashHashIndustries;
+      'hash.hash-measurement-item': HashHashMeasurementItem;
+      'hash.hash-neighborhood-item': HashHashNeighborhoodItem;
+      'hash.hash-partners': HashHashPartners;
+      'hash.hash-pricing': HashHashPricing;
+      'hash.hash-pricing-factor': HashHashPricingFactor;
+      'hash.hash-process': HashHashProcess;
+      'hash.hash-promise-item': HashHashPromiseItem;
+      'hash.hash-relay-scenario': HashHashRelayScenario;
+      'hash.hash-relay-step': HashHashRelayStep;
+      'hash.hash-result-card': HashHashResultCard;
+      'hash.hash-results': HashHashResults;
+      'hash.hash-review-card': HashHashReviewCard;
+      'hash.hash-search-intent': HashHashSearchIntent;
+      'hash.hash-seo-gaps': HashHashSeoGaps;
+      'hash.hash-service-item': HashHashServiceItem;
+      'hash.hash-services': HashHashServices;
+      'hash.hash-stat-item': HashHashStatItem;
+      'hash.hash-stats': HashHashStats;
+      'hash.hash-step-item': HashHashStepItem;
+      'hash.hash-table-row': HashHashTableRow;
+      'hash.hash-team': HashHashTeam;
+      'hash.hash-text-item': HashHashTextItem;
+      'hash.hash-week-item': HashHashWeekItem;
       'industry-reports.adoption-cards': IndustryReportsAdoptionCards;
       'industry-reports.aeo-geo-card': IndustryReportsAeoGeoCard;
       'industry-reports.benchmark-card': IndustryReportsBenchmarkCard;
@@ -1386,6 +2009,7 @@ declare module '@strapi/strapi' {
       'section.accordion2': SectionAccordion2;
       'section.adv': SectionAdv;
       'section.banner': SectionBanner;
+      'section.banner-consultation': SectionBannerConsultation;
       'section.blog-better-block': SectionBlogBetterBlock;
       'section.card-slider': SectionCardSlider;
       'section.case-approach': SectionCaseApproach;

@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_hash_hash_google_reviews",
+  "info": {
+    "displayName": "Hash-Google-Reviews"
+  },
+  "options": {},
+  "attributes": {
+    "ratingValue": {
+      "type": "string"
+    },
+    "ratingLabel": {
+      "type": "string"
+    },
+    "reviewsCount": {
+      "type": "string"
+    },
+    "reviews": {
+      "type": "component",
+      "component": "hash.hash-review-card",
+      "repeatable": true
+    },
+    "ctaTitle": {
+      "type": "string"
+    },
+    "ctaDescription": {
+      "type": "blocks"
+    },
+    "ctaButtonLabel": {
+      "type": "string"
+    },
+    "ctaButtonUrl": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

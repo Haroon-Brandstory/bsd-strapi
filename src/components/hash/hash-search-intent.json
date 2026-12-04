@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_hash_hash_search_intents",
+  "info": {
+    "displayName": "Hash-Search-Intent"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "orangeText": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "blocks"
+    },
+    "items": {
+      "type": "component",
+      "component": "hash.hash-card-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

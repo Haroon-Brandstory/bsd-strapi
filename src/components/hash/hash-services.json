@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_hash_hash_services",
+  "info": {
+    "displayName": "Hash-Services"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "orangeText": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "blocks"
+    },
+    "items": {
+      "type": "component",
+      "component": "hash.hash-service-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
