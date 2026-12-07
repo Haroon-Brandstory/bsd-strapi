@@ -431,6 +431,8 @@ export interface HashHashBoroughItem extends Struct.ComponentSchema {
     displayName: 'Hash-Borough-Item';
   };
   attributes: {
+    buttonLabel: Schema.Attribute.String;
+    buttonUrl: Schema.Attribute.String;
     description: Schema.Attribute.Blocks;
     neighborhoods: Schema.Attribute.Component<
       'hash.hash-neighborhood-item',
@@ -468,6 +470,18 @@ export interface HashHashCardItem extends Struct.ComponentSchema {
   };
 }
 
+export interface HashHashChartBar extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_chart_bars';
+  info: {
+    displayName: 'Hash-Chart-Bar';
+  };
+  attributes: {
+    height: Schema.Attribute.String;
+    multiplier: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface HashHashChecklistItem extends Struct.ComponentSchema {
   collectionName: 'components_hash_hash_checklist_items';
   info: {
@@ -486,9 +500,12 @@ export interface HashHashCity extends Struct.ComponentSchema {
   };
   attributes: {
     boroughs: Schema.Attribute.Component<'hash.hash-borough-item', true>;
+    boroughsAllLabel: Schema.Attribute.String;
     boroughsEyebrow: Schema.Attribute.String;
     boroughsIntro: Schema.Attribute.Blocks;
     boroughsTitle: Schema.Attribute.String;
+    browseLocalLabel: Schema.Attribute.String;
+    browseLocalUrl: Schema.Attribute.String;
     eyebrow: Schema.Attribute.String;
     image: Schema.Attribute.Media<'images'>;
     insights: Schema.Attribute.Component<'hash.hash-city-insight', true>;
@@ -812,6 +829,9 @@ export interface HashHashResults extends Struct.ComponentSchema {
   };
   attributes: {
     cards: Schema.Attribute.Component<'hash.hash-result-card', true>;
+    chartBars: Schema.Attribute.Component<'hash.hash-chart-bar', true>;
+    chartBaselineLabel: Schema.Attribute.String;
+    chartResultLabel: Schema.Attribute.String;
     eyebrow: Schema.Attribute.String;
     featuredButtonLabel: Schema.Attribute.String;
     featuredButtonUrl: Schema.Attribute.String;
@@ -1945,6 +1965,7 @@ declare module '@strapi/strapi' {
       'hash.hash-borough-item': HashHashBoroughItem;
       'hash.hash-button': HashHashButton;
       'hash.hash-card-item': HashHashCardItem;
+      'hash.hash-chart-bar': HashHashChartBar;
       'hash.hash-checklist-item': HashHashChecklistItem;
       'hash.hash-city': HashHashCity;
       'hash.hash-city-insight': HashHashCityInsight;

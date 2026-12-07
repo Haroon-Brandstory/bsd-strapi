@@ -14,6 +14,9 @@
     "reviewsCount": {
       "type": "string"
     },
+    "reviewsCountLabel": {
+      "type": "string"
+    },
     "reviews": {
       "type": "component",
       "component": "hash.hash-review-card",

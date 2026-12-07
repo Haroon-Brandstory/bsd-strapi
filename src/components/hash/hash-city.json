@@ -40,6 +40,15 @@
       "type": "component",
       "component": "hash.hash-borough-item",
       "repeatable": true
+    },
+    "boroughsAllLabel": {
+      "type": "string"
+    },
+    "browseLocalLabel": {
+      "type": "string"
+    },
+    "browseLocalUrl": {
+      "type": "string"
     }
   },
   "config": {}

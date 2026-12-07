@@ -39,6 +39,17 @@
         "images"
       ]
     },
+    "chartBars": {
+      "type": "component",
+      "component": "hash.hash-chart-bar",
+      "repeatable": true
+    },
+    "chartBaselineLabel": {
+      "type": "string"
+    },
+    "chartResultLabel": {
+      "type": "string"
+    },
     "cards": {
       "type": "component",
       "component": "hash.hash-result-card",

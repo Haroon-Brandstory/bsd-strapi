@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_hash_hash_chart_bars",
+  "info": {
+    "displayName": "Hash-Chart-Bar"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "multiplier": {
+      "type": "string"
+    },
+    "height": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
