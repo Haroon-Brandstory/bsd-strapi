@@ -565,6 +565,8 @@ export interface HashHashContactPopup extends Struct.ComponentSchema {
   };
   attributes: {
     buttonLabel: Schema.Attribute.String;
+    companyLabel: Schema.Attribute.String;
+    companyPlaceholder: Schema.Attribute.String;
     contactEmail: Schema.Attribute.Email;
     contactPhone: Schema.Attribute.String;
     description: Schema.Attribute.Text;
@@ -572,8 +574,11 @@ export interface HashHashContactPopup extends Struct.ComponentSchema {
     emailPlaceholder: Schema.Attribute.String;
     emailSubject: Schema.Attribute.String;
     eyebrow: Schema.Attribute.String;
-    goalLabel: Schema.Attribute.String;
-    goalPlaceholder: Schema.Attribute.String;
+    helpLabel: Schema.Attribute.String;
+    helpPlaceholder: Schema.Attribute.Text;
+    marketingConsentLabel: Schema.Attribute.Text;
+    nameLabel: Schema.Attribute.String;
+    namePlaceholder: Schema.Attribute.String;
     note: Schema.Attribute.Text;
     openDelayMs: Schema.Attribute.Integer &
       Schema.Attribute.SetMinMax<
@@ -586,10 +591,12 @@ export interface HashHashContactPopup extends Struct.ComponentSchema {
     phoneLabel: Schema.Attribute.String;
     phoneNote: Schema.Attribute.String;
     phonePlaceholder: Schema.Attribute.String;
-    priorities: Schema.Attribute.Component<'hash.hash-text-item', true>;
+    privacyNotice: Schema.Attribute.Text;
+    privacyPolicyLabel: Schema.Attribute.String;
+    privacyPolicyUrl: Schema.Attribute.String;
+    services: Schema.Attribute.Component<'hash.hash-text-item', true>;
+    servicesLabel: Schema.Attribute.String;
     title: Schema.Attribute.String;
-    websiteLabel: Schema.Attribute.String;
-    websitePlaceholder: Schema.Attribute.String;
   };
 }
 
@@ -632,6 +639,7 @@ export interface HashHashGoogleReviews extends Struct.ComponentSchema {
     ratingValue: Schema.Attribute.String;
     reviews: Schema.Attribute.Component<'hash.hash-review-card', true>;
     reviewsCount: Schema.Attribute.String;
+    reviewsCountLabel: Schema.Attribute.String;
   };
 }
 

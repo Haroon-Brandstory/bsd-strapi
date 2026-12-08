@@ -14,6 +14,12 @@
     "description": {
       "type": "text"
     },
+    "nameLabel": {
+      "type": "string"
+    },
+    "namePlaceholder": {
+      "type": "string"
+    },
     "emailLabel": {
       "type": "string"
     },
@@ -26,22 +32,37 @@
     "phonePlaceholder": {
       "type": "string"
     },
-    "websiteLabel": {
+    "companyLabel": {
       "type": "string"
     },
-    "websitePlaceholder": {
+    "companyPlaceholder": {
       "type": "string"
     },
-    "goalLabel": {
+    "servicesLabel": {
       "type": "string"
     },
-    "goalPlaceholder": {
-      "type": "string"
-    },
-    "priorities": {
+    "services": {
       "type": "component",
       "component": "hash.hash-text-item",
       "repeatable": true
+    },
+    "helpLabel": {
+      "type": "string"
+    },
+    "helpPlaceholder": {
+      "type": "text"
+    },
+    "privacyNotice": {
+      "type": "text"
+    },
+    "privacyPolicyLabel": {
+      "type": "string"
+    },
+    "privacyPolicyUrl": {
+      "type": "string"
+    },
+    "marketingConsentLabel": {
+      "type": "text"
     },
     "buttonLabel": {
       "type": "string"
