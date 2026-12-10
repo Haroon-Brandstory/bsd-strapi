@@ -984,6 +984,26 @@ export interface HashHashTeam extends Struct.ComponentSchema {
   };
 }
 
+export interface HashHashTeamPerformance extends Struct.ComponentSchema {
+  collectionName: 'components_hash_hash_team_performances';
+  info: {
+    displayName: 'Hash-Team-Performance';
+  };
+  attributes: {
+    cards: Schema.Attribute.Component<'element.feature-card', true>;
+    footerNote: Schema.Attribute.Text;
+    footerOrangeText: Schema.Attribute.String;
+    footerText: Schema.Attribute.String;
+    image: Schema.Attribute.Media<'images'>;
+    imageAlt: Schema.Attribute.String;
+    label: Schema.Attribute.String;
+    orangeText: Schema.Attribute.String;
+    para: Schema.Attribute.Blocks;
+    title: Schema.Attribute.String;
+    titleSuffix: Schema.Attribute.String;
+  };
+}
+
 export interface HashHashTextItem extends Struct.ComponentSchema {
   collectionName: 'components_hash_hash_text_items';
   info: {
@@ -2006,6 +2026,7 @@ declare module '@strapi/strapi' {
       'hash.hash-step-item': HashHashStepItem;
       'hash.hash-table-row': HashHashTableRow;
       'hash.hash-team': HashHashTeam;
+      'hash.hash-team-performance': HashHashTeamPerformance;
       'hash.hash-text-item': HashHashTextItem;
       'hash.hash-week-item': HashHashWeekItem;
       'industry-reports.adoption-cards': IndustryReportsAdoptionCards;

@@ -776,6 +776,7 @@ export interface ApiLocationPageLocationPage
         'hash.hash-process',
         'hash.hash-industries',
         'hash.hash-city',
+        'hash.hash-team-performance',
         'hash.hash-team',
         'hash.hash-google-reviews',
         'hash.hash-pricing',
