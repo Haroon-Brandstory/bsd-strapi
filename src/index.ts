@@ -12,29 +12,15 @@ const BLOG_UID = 'api::blog.blog';
  */
 const SHOULD_RUN_CONTENT_SEED = process.env.RUN_CONTENT_SEED === 'true';
 
+/** Only the files for the current seed run. Older files stay in data/seeds but are not re-run. */
 const LOCATION_SEED_FILES = [
-  'data/seeds/location-pages-aeo-cities.json',
-  'data/seeds/b2b-performance-marketing-services-new-york.json',
-  'data/seeds/b2c-performance-marketing-location-pages.json',
-  'data/seeds/brandstory-ai-development-location-pages.json',
-  'data/seeds/brandstory-ai-development-15-us-location-pages-v2.json',
-  'data/seeds/brandstory-b2c-performance-marketing-15-us-location-pages.json',
-  'data/seeds/brandstory-product-design-15-us-location-pages.json',
-  'data/seeds/brandstory-go-to-market-15-us-location-pages.json',
-  'data/seeds/brandstory-employer-branding-15-us-location-pages.json',
-  'data/seeds/brandstory-ui-ux-design-15-us-location-pages.json',
-  'data/seeds/brandstory-mobile-app-development-15-us-location-pages.json',
-  'data/seeds/brandstory-api-development-integration-15-us-location-pages.json',
-  'data/seeds/brandstory-digital-transformation-services-15-us-location-pages.json',
-  'data/seeds/brandstory-cybersecurity-services-15-us-location-pages.json',
-  'data/seeds/brandstory-data-analytics-15-us-location-pages.json',
-  'data/seeds/brandstory-custom-software-development-15-us-location-pages.json',
-  'data/seeds/brandstory-software-consulting-15-us-location-pages.json',
-  'data/seeds/brandstory-it-consulting-services-15-us-location-pages.json',
+  'data/seeds/aeo-services-atlanta.json',
 ];
 
-/** Overwrite existing by fullPath. Keep empty for prod-safe create-only seeding. */
-const LOCATION_UPSERT_FILES = new Set<string>([]);
+/** Overwrite existing by fullPath. Empty this again once the prod seed run is verified. */
+const LOCATION_UPSERT_FILES = new Set<string>([
+  'data/seeds/aeo-services-atlanta.json',
+]);
 
 /** Blog seed files (create-only unless listed in BLOG_UPSERT_FILES). */
 const BLOG_SEED_FILES: string[] = [];
