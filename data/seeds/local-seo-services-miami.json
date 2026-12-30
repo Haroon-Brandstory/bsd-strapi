@@ -1,0 +1,1959 @@
+{
+  "locationPages": [
+    {
+      "pageTitle": "Local SEO Services in Miami for Tourism Businesses",
+      "fullPath": "local-seo-services-miami",
+      "seotitle": "Local SEO Services in Miami for Tourism & Hospitality",
+      "seodescription": "Local SEO services in Miami for hotels, attractions and tour operators. Improve destination discovery, Google Maps visibility and direct reservation journeys.",
+      "sections": [
+        {
+          "__component": "hash.hash-hero",
+          "title": "Local SEO Services in Miami for",
+          "orangeText": "Tourism Businesses",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A Miami vacation begins on a screen. Visitors compare excursions, hotel locations and things to do long before they reach the airport. Others arrive with open schedules and decide what to book that afternoon."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We help tourism businesses become discoverable at both moments. BrandStory Global develops "
+                },
+                {
+                  "type": "link",
+                  "url": "https://brandstoryglobal.com/services/seo/local",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "local organic search strategies"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " that explain experiences clearly, connect them to the surrounding destination and give guests a practical route to book with you directly."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "For operators, the goal is less dependence on searches for their own brand and more opportunities to introduce their experiences to travelers who have yet to choose."
+                }
+              ]
+            }
+          ],
+          "buttons": [
+            {
+              "buttonLabel": "Review My Visitor Search Journey",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us",
+              "variant": "primary"
+            },
+            {
+              "buttonLabel": "Explore Hospitality Digital Work",
+              "buttonUrl": "https://brandstoryglobal.com/case-studies/resort-restaurant-website-redesign-online-booking-growth",
+              "variant": "outline"
+            }
+          ],
+          "consultationEyebrow": "BEFORE THE ITINERARY IS SET",
+          "consultationTitle": "Can a first-time visitor find and choose your experience?",
+          "consultationDescription": "Identify gaps between destination research and the point at which a guest can commit.",
+          "consultationItems": [
+            {
+              "title": "Check discoverability for activities and occasion-based searches."
+            },
+            {
+              "title": "Look for missing departure, admission or accommodation information."
+            },
+            {
+              "title": "Inspect direct reservation steps for avoidable confusion."
+            }
+          ],
+          "consultationButtonLabel": "Assess My Booking Discovery",
+          "consultationButtonUrl": "https://brandstoryglobal.com/contact-us"
+        },
+        {
+          "__component": "hash.hash-stats",
+          "items": [
+            {
+              "value": "28.3M",
+              "label": "Visitors to Greater Miami and Miami Beach in 2025"
+            },
+            {
+              "value": "$22.7B",
+              "label": "Visitor expenditures across the destination in 2025"
+            },
+            {
+              "value": "$10.4B",
+              "label": "Lodging expenditure by those visitors"
+            },
+            {
+              "value": "216K+",
+              "label": "Jobs supported by the visitor economy"
+            },
+            {
+              "value": "$32.2B",
+              "label": "Total economic impact of tourism in 2025"
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-seo-gaps",
+          "eyebrow": "THE LOST PLACE ON THE ITINERARY",
+          "title": "What keeps visitors from discovering you directly?",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Source: Greater Miami Convention & Visitors Bureau, tourism performance release, June 3, 2026. These are destination-level economic indicators, not search campaign metrics."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A traveler can compare dozens of options without knowing your business exists. The missing piece may be the way an offering is described rather than the attractiveness of the experience."
+                }
+              ]
+            }
+          ],
+          "cards": [
+            {
+              "number": "01",
+              "title": "Platform-first discovery",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Aggregator pages can answer trip-planning questions more completely than the operator's own website."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "02",
+              "title": "Poor package differentiation",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Private, group and family activities may appear identical in search."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "03",
+              "title": "Unclear arrangements",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Guests abandon consideration when they cannot confirm meeting points, durations or restrictions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "04",
+              "title": "Short-lived seasonal content",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Recurring event and holiday information can lose continuity when pages are repeatedly removed."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-results",
+          "title": "Turn a destination idea into an experience worth choosing",
+          "featuredEyebrow": "FEATURED INDUSTRY",
+          "featuredTitle": "Tourism & hospitality",
+          "featuredDescription": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Hotels, cruise-related operators, attractions and activity providers need their websites to function as useful planning resources, not just brand brochures. A well-defined experience page can explain what a guest will receive, where it starts, what is included and how to check availability."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Evidence — BrandStory's resort and restaurant website redesign",
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "format": "unordered",
+              "children": [
+                {
+                  "type": "list-item",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "62%",
+                      "bold": true
+                    },
+                    {
+                      "type": "text",
+                      "text": " reported growth in completed online reservations."
+                    }
+                  ]
+                },
+                {
+                  "type": "list-item",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "48%",
+                      "bold": true
+                    },
+                    {
+                      "type": "text",
+                      "text": " reported improvement in visitor engagement."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "The engagement was a website redesign, not a Miami Local SEO campaign. Its findings illustrate the importance of usable booking pathways after discovery."
+                }
+              ]
+            }
+          ],
+          "featuredButtonLabel": "Read the hospitality booking case study",
+          "featuredButtonUrl": "https://brandstoryglobal.com/case-studies/resort-restaurant-website-redesign-online-booking-growth",
+          "chartBars": [
+            {
+              "title": "Growth in completed online reservations",
+              "multiplier": "1.62×",
+              "height": "40.5%"
+            },
+            {
+              "title": "Improvement in visitor engagement",
+              "multiplier": "1.48×",
+              "height": "37%"
+            }
+          ],
+          "chartBaselineLabel": "1× baseline",
+          "chartResultLabel": "Result",
+          "cards": [
+            {
+              "metric": "$13.24B",
+              "metricLabel": "Miami city retail sales (2022)",
+              "description": "Present distinctive collections alongside visitor-friendly store details.",
+              "industry": "RETAIL",
+              "buttonLabel": "Improve boutique discovery",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "metric": "57.7%",
+              "metricLabel": "Foreign-born city residents (2020–2024)",
+              "description": "Offer accurate language information where staff can actually support it.",
+              "industry": "LANGUAGES AND PROFESSIONAL SERVICES",
+              "buttonLabel": "Reach multilingual audiences",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "metric": "30.8%",
+              "metricLabel": "Owner-occupied housing rate (2020–2024)",
+              "description": "Distinguish tenant, relocation and owner-facing services.",
+              "industry": "PROPERTY SERVICES",
+              "buttonLabel": "Refine property queries",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "metric": "15.9%",
+              "metricLabel": "Of city residents are 65 or older (2025 estimates table)",
+              "description": "Clarify registration, access and practitioner information.",
+              "industry": "HEALTHCARE",
+              "buttonLabel": "Improve practice findability",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "metric": "$12B+",
+              "metricLabel": "Hospitality wages across Miami-Dade (2025)",
+              "description": "Organize venue information by occasions and group capacity.",
+              "industry": "DINING AND EVENTS",
+              "buttonLabel": "Build occasion-led reach",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "metric": "27.3 min",
+              "metricLabel": "Mean commute for Miami city workers (2020–2024)",
+              "description": "Explain pickup arrangements and route-related service limits.",
+              "industry": "MOBILITY AND TRANSPORT",
+              "buttonLabel": "Improve transport discovery",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            }
+          ],
+          "note": "Sources: Census QuickFacts, Miami city; GMCVB 2025 visitor economy release. Indicators have different geographic scopes and are not individual business outcomes."
+        },
+        {
+          "__component": "hash.hash-services",
+          "eyebrow": "MAKE THE EXPERIENCE FINDABLE",
+          "title": "Local SEO services in Miami for trip-planning decisions",
+          "items": [
+            {
+              "title": "Venue and experience listings",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Maintain correct opening times, photos, booking URLs and categories through "
+                    },
+                    {
+                      "type": "link",
+                      "url": "https://brandstoryglobal.com/services/seo/gmb",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "business listing management"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " for eligible physical businesses. Keep separate listings only for distinct eligible operations."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "Guests can verify where to go and when they can arrive."
+            },
+            {
+              "title": "Destination-led query planning",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Through "
+                    },
+                    {
+                      "type": "link",
+                      "url": "https://brandstoryglobal.com/services/seo",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "organic keyword strategy"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", explore combinations of activities, district names, trip lengths and party needs. Give each experience page a clear subject rather than chasing every travel phrase."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "Offerings become relevant to the way people describe their trips."
+            },
+            {
+              "title": "Itinerary-oriented content",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Show real schedules, meeting instructions and inclusions. Develop "
+                    },
+                    {
+                      "type": "link",
+                      "url": "https://brandstoryglobal.com/services/content-marketing",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "useful visitor content"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " for first-time travelers without publishing generic travel filler."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "People can decide whether an activity fits their travel plans."
+            },
+            {
+              "title": "Booking website health",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Inspect page accessibility, mobile reservation links, internal pathways and stable URLs for repeat events. Consider "
+                    },
+                    {
+                      "type": "link",
+                      "url": "https://brandstoryglobal.com/services/web-development",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "web development support"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " where browsing becomes difficult."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "Fewer disconnects after a guest discovers the offering."
+            },
+            {
+              "title": "Destination authority and guest feedback",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Review relevant visitor directories, tourism memberships and inconsistent venue references. Encourage honest guest reviews without incentives tied to ratings."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "More reliable information across the channels guests consult."
+            },
+            {
+              "title": "Reservation attribution",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Separate booking-platform referrals, direct organic sessions and available listing interactions. Record reservations only when the booking system can support that connection."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "A clearer picture of direct discovery versus intermediary activity."
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-process",
+          "title": "Start with the experience calendar",
+          "steps": [
+            {
+              "number": "01",
+              "title": "Catalogue bookable experiences",
+              "description": "Establish capacity, locations, departure periods and audience restrictions."
+            },
+            {
+              "number": "02",
+              "title": "Study trip planning",
+              "description": "Identify what visitors search before traveling and what they need during their stay."
+            },
+            {
+              "number": "03",
+              "title": "Assign landing destinations",
+              "description": "Distinguish accommodation, attractions, private activities and recurring events."
+            },
+            {
+              "number": "04",
+              "title": "Prepare decision information",
+              "description": "Improve itinerary context, product details and live reservation access."
+            },
+            {
+              "number": "05",
+              "title": "Compare comparable periods",
+              "description": "Examine booking patterns with seasonality and availability in mind."
+            }
+          ],
+          "timelineLabel": "Make the next selling window easier to navigate",
+          "weeks": [
+            {
+              "label": "DAYS 1–7",
+              "title": "Visitor information map",
+              "description": "Review experience pages, listing data and reservation systems."
+            },
+            {
+              "label": "DAYS 8–14",
+              "title": "Travel-intent calendar",
+              "description": "Investigate pre-arrival and in-destination searches."
+            },
+            {
+              "label": "DAYS 15–21",
+              "title": "Reservation-path correction record",
+              "description": "Resolve approved information gaps and update stable pages."
+            },
+            {
+              "label": "DAYS 22–30",
+              "title": "Destination discovery plan",
+              "description": "Review progress near upcoming selling dates."
+            }
+          ],
+          "note": "A traveler should be able to understand the essential details of a bookable experience before being asked to commit.",
+          "measurementTitle": "Evaluate the choices guests make after discovering you",
+          "measurementCaption": "Signal and business question",
+          "measurementCol1": "Signal",
+          "measurementCol2": "Business question",
+          "measurements": [
+            {
+              "title": "Unbranded experience impressions",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Are new travelers encountering available offerings?"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Destination query landing pages",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Do relevant searches reach suitable products?"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Profile directions requests",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Is a guest looking for the actual venue?"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Reservation-link interactions",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Which offerings prompt deeper consideration?"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Attributable direct reservations",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "What can be connected to organic acquisition?"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cancellation or unsuitable-request patterns",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Is important information missing before checkout?"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Year-over-year seasonal comparisons",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Are changes being interpreted against similar booking windows?"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "reportingExample": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Example:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " An increase in tour-page visits during a major event is not automatically a campaign result. Compare capacity, event dates and comparable travel periods before interpreting the difference."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-industries",
+          "title": "Be relevant to the reason someone visits or lives here",
+          "items": [
+            {
+              "title": "Tour operators",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Describe duration, launch point, restrictions and truthful availability."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Attractions",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Explain admission procedures, opening periods and accessibility information."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Travel agencies",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Structure pages around real trip-planning services and destination expertise."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hotels & resorts",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Differentiate room options, property amenities and direct booking terms."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Restaurants",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Give potential diners useful information about cuisine, groups and reservations."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cruise excursions",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Explain arrival-time requirements and verified meeting arrangements."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Retail businesses",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Identify on-site product categories and tourist shopping services."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Wellness providers",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Present locally available appointments and approved practitioner information."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Real estate & relocation",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Explain viewing procedures and genuine neighborhood resources."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Professional firms",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Make local meeting options and individual service specialties searchable."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-city",
+          "title": "Travel and resident demand are not interchangeable",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sources: Census QuickFacts and GMCVB. Population statistics concern Miami city; tourism figures concern Greater Miami and Miami Beach."
+                }
+              ]
+            }
+          ],
+          "insights": [
+            {
+              "title": "Miami city's estimated population was 489,812 in July 2025",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Maintain useful resident-facing information even outside tourist periods."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "City population grew 10.8% from the April 2020 base to July 2025",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Reassess audience segments rather than assume every search comes from a visitor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "City density was 12,285.8 residents per square mile in 2020",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Make the physical location and access instructions easy to understand."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "GMCVB reported a 4.1% rise in visitor spending from 2024 to 2025",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Review product demand across comparable booking windows, not just annual traffic."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "boroughsTitle": "Connect the experience to the right destination district",
+          "boroughsIntro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Miami Beach and Coral Gables are separate municipalities within Miami-Dade; coverage is based on real business operations."
+                }
+              ]
+            }
+          ],
+          "boroughs": [
+            {
+              "title": "Downtown Miami & Brickell",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Waterfront activities, business trips and organized events."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Give business travelers and waterfront visitors information on how to fit an offering into their day."
+                    }
+                  ]
+                }
+              ],
+              "neighborhoods": [
+                {
+                  "title": "Bayside Marketplace area",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Explain precise excursion assembly points."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Bayfront Park area",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Maintain accurate event-linked arrangements."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Museum Park area",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Identify educational or cultural visit requirements."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Brickell",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Differentiate weekday business needs from leisure plans."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "buttonLabel": "Explore urban itineraries",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "title": "Miami Beach",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Accommodation, oceanfront leisure and visitor services."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Help visitors distinguish coastal activities by location rather than assume all experiences begin in South Beach."
+                    }
+                  ]
+                }
+              ],
+              "neighborhoods": [
+                {
+                  "title": "South Beach",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Publish accurate beach-area access details."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Mid Beach",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Explain amenities for guests staying nearby."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "North Beach",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Clarify operating windows away from southern districts."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Sunset Harbour",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Present actual launch points and local meeting instructions."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "buttonLabel": "Review beach discovery",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "title": "Wynwood & Design District",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Cultural visits, exhibitions and independent retail."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Consider how visitors discover distinctive establishments and exhibitions."
+                    }
+                  ]
+                }
+              ],
+              "neighborhoods": [
+                {
+                  "title": "Wynwood Walls vicinity",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Describe the relationship of your venue to nearby attractions."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Wynwood Norte",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "State the location of independently operated experiences."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Midtown Miami",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Make retail and dining itineraries intelligible."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Miami Design District",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Emphasize genuine showroom or cultural offerings."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "buttonLabel": "Plan creative-district reach",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "title": "Coconut Grove & Coral Gables",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Neighborhood experiences, dining occasions and heritage visits."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Present authentic places of interest and the practical details needed for a visit."
+                    }
+                  ]
+                }
+              ],
+              "neighborhoods": [
+                {
+                  "title": "Coconut Grove Village Center",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Explain walk-in versus scheduled experiences."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Dinner Key",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Verify marina-related access and excursion arrangements."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Miracle Mile",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Give occasion-based visitors useful appointment or dining details."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Biltmore area",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Describe the services you actually provide near the landmark."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "buttonLabel": "Examine neighborhood itineraries",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            }
+          ],
+          "boroughsAllLabel": "All Areas",
+          "browseLocalLabel": "Select My Visitor Catchment",
+          "browseLocalUrl": "https://brandstoryglobal.com/contact-us"
+        },
+        {
+          "__component": "hash.hash-pricing",
+          "title": "Choose an engagement that fits the booking operation",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "An independent attraction may require a few dependable experience pages and one venue listing. An operator selling multiple departures, properties or language-specific packages will need a larger content and reservation review. Estimates are based on the actual digital footprint and agreed activities."
+                }
+              ]
+            }
+          ],
+          "buttonLabel": "Discuss My Tourism SEO Budget",
+          "buttonUrl": "https://brandstoryglobal.com/contact-us"
+        },
+        {
+          "__component": "hash.hash-consultation",
+          "title": "Let's examine the next period you want to sell",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We will focus on what your business can actually sell during the next booking window and the information that a traveler needs to make that choice."
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "title": "Travel dates",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Indicate the priority booking periods."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Experience economics",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Identify offerings you would prefer to sell directly."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Guest types",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Explain the groups for whom each package is suitable."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Booking channels",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Distinguish website reservations from agent bookings."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Language readiness",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Identify languages your business can support accurately."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "buttonLabel": "Build My Destination Search Plan",
+          "buttonUrl": "https://brandstoryglobal.com/contact-us"
+        },
+        {
+          "__component": "hash.hash-team-performance",
+          "title": "Expertise across destination discovery and guest decisions",
+          "para": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "See the range of digital projects in our "
+                },
+                {
+                  "type": "link",
+                  "url": "https://brandstoryglobal.com/our-works",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "work portfolio"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "cards": [
+            {
+              "title": "Travel demand researcher",
+              "description": "Interprets pre-trip questions and spontaneous local searches."
+            },
+            {
+              "title": "Experience editor",
+              "description": "Organizes verified package details around visitor needs."
+            },
+            {
+              "title": "Booking pathway specialist",
+              "description": "Inspects the transition from content to reservation."
+            },
+            {
+              "title": "Seasonality analyst",
+              "description": "Contextualizes performance against capacity and selling dates."
+            }
+          ],
+          "footerText": "500+ brands supported across markets",
+          "footerNote": "The agency portfolio reports this company-wide client reach; it is not a count of Miami tourism engagements."
+        },
+        {
+          "__component": "hash.hash-team",
+          "title": "Four visitor-discovery issues and how they are resolved",
+          "scenarios": [
+            {
+              "label": "Aggregators dominate activity searches",
+              "steps": [
+                {
+                  "number": "1",
+                  "title": "Discovery",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Compare itinerary query coverage"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "2",
+                  "title": "Editorial response",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Add useful experience detail"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "3",
+                  "title": "Website response",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Strengthen product destinations"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "4",
+                  "title": "Evaluation",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Monitor unbranded impressions"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Similar packages confuse visitors",
+              "steps": [
+                {
+                  "number": "1",
+                  "title": "Discovery",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Inspect package selection"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "2",
+                  "title": "Editorial response",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Clarify inclusions and limits"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "3",
+                  "title": "Website response",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Make options distinguishable"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "4",
+                  "title": "Evaluation",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Review suitable bookings"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Event pages vanish",
+              "steps": [
+                {
+                  "number": "1",
+                  "title": "Discovery",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Inspect recurring-event URL history"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "2",
+                  "title": "Editorial response",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Maintain useful current information"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "3",
+                  "title": "Website response",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Retain stable routes where appropriate"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "4",
+                  "title": "Evaluation",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Compare seasonal page performance"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Guests cannot complete reservations",
+              "steps": [
+                {
+                  "number": "1",
+                  "title": "Discovery",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Review journey friction"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "2",
+                  "title": "Editorial response",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Put essential information before the button"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "3",
+                  "title": "Website response",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Test booking links"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "4",
+                  "title": "Evaluation",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Examine reservation-path events"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-google-reviews",
+          "ratingValue": "4.0",
+          "ratingLabel": "Google Reviews · Brandstory Solutions Pvt. Ltd.",
+          "reviewsCount": "112 Client reviews",
+          "reviews": [
+            {
+              "quote": "Had a good experience working with BrandStory. The team was responsive, understood what we were looking for, and communicated clearly throughout the process. They were helpful with digital marketing and SEO requirements, and overall the experience was smooth. Would recommend them to businesses looking for digital marketing support.",
+              "author": "Yashwanth",
+              "sourceLabel": "2 months ago · 5/5"
+            },
+            {
+              "quote": "After going through multiple agencies, I chose BrandStory and they proved to be the best website development company in Bangalore. They are affordable, responsive and extremely professional from day one. Within two months, our organic traffic went up by 35% and conversion rates improved noticeably. Great job by a knowledgeable and supportive team.",
+              "author": "AJEET KUMAR PAL",
+              "sourceLabel": "a year ago · 5/5"
+            },
+            {
+              "quote": "BrandStory understands our specific eCommerce needs. Their web development services Bangalore, combine technical expertise with customer-friendly support. Big thanks to Raj, the manager, who kept communication clear and valued our satisfaction. The site loads fast, handles payment integration seamlessly, and we’ve already received positive feedback from our customers.",
+              "author": "Anchal Yadav",
+              "sourceLabel": "a year ago · 4/5"
+            },
+            {
+              "quote": "BrandStory stands out as the top website development company in Bangalore. Their service is responsive, affordable and highly skilled. Raj patiently guided us throughout the project and he made sure that we understood how to manage the backend. Currently, our website is not only faster but also much more user friendly.",
+              "author": "Namadev R",
+              "sourceLabel": "a year ago · 5/5"
+            },
+            {
+              "quote": "We recently worked with BrandStory and had a fantastic experience. From start to finish, the entire process was smooth and professional. The team is skilled, responsive, and truly cares about delivering quality work. They kept us updated, met all deadlines, and took our feedback seriously. It never felt like just another project to them because they really went the extra mile. If you're looking for one of the best software and web development companies in Bangalore, I highly recommend BrandStory!",
+              "author": "Prakash Subramanian",
+              "sourceLabel": "a year ago · 5/5"
+            }
+          ],
+          "ctaTitle": "Which experiences have room for more direct discovery?",
+          "ctaDescription": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Keep search planning aligned with the visitor calendar",
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "format": "unordered",
+              "children": [
+                {
+                  "type": "list-item",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Changes to itineraries are discussed with the people who operate the experiences."
+                    }
+                  ]
+                },
+                {
+                  "type": "list-item",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Booking-related improvements account for available reservation technology."
+                    }
+                  ]
+                },
+                {
+                  "type": "list-item",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Reviews distinguish effects of events, occupancy and pricing from observable SEO signals."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Read our "
+                },
+                {
+                  "type": "link",
+                  "url": "https://brandstoryglobal.com/case-studies/resort-restaurant-website-redesign-online-booking-growth",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "hospitality project example"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We examine upcoming departures, bookable packages and existing website journeys to identify where useful destination questions lack a satisfactory answer. Priorities reflect actual capacity and the audiences you want to welcome."
+                }
+              ]
+            }
+          ],
+          "ctaButtonLabel": "Find My Uncovered Visitor Questions",
+          "ctaButtonUrl": "https://brandstoryglobal.com/contact-us"
+        },
+        {
+          "__component": "hash.hash-faq",
+          "eyebrow": "FAQ",
+          "title": "Common Questions About Local SEO Services in Miami",
+          "items": [
+            {
+              "question": "Can tourism SEO reduce dependence on travel marketplaces?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "It can support independent discovery and direct booking opportunities, but it cannot guarantee that visitors will choose your site instead of a third-party platform."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "What should a tour page contain for local search?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Use the real departure location, duration, inclusions, restrictions and a current reservation option. The amount of detail should match the experience being sold."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "Are bilingual experience pages worth creating?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "They can help if visitors use those languages and the operator can support them. Publish accurate translations, not automatically generated near-identical pages."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "Should a recurring festival page be deleted after each event?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "A stable page may retain useful year-round context. Update dates, clearly distinguish past events and avoid leaving obsolete booking information visible."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "Can guests discover our business before arriving in Florida?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Yes. Location-qualified organic queries can be made from outside the destination; map visibility still varies with factors such as the searcher's location."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "How do you account for seasonality in reports?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Compare similar travel periods and note capacity, major events, price changes and cancellations before interpreting acquisition trends."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "Can SEO track a reservation made through an external booking engine?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Only when the external platform and approved tracking setup provide suitable data. Report measurable interactions separately from confirmed reservations."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-closing-cta",
+          "title": "Be part of the plan before the trip begins",
+          "description": "Give potential guests the information they need to choose your Miami experience on its own merits.",
+          "buttonLabel": "Prepare My Business for Visitor Discovery",
+          "buttonUrl": "https://brandstoryglobal.com/contact-us"
+        },
+        {
+          "__component": "hash.hash-contact-popup",
+          "eyebrow": "BRANDSTORY GLOBAL",
+          "title": "Tell us what you want Local SEO to achieve",
+          "description": "Share your website and top priority so our team can focus on the Miami buyer questions that matter to your business.",
+          "nameLabel": "Name",
+          "namePlaceholder": "Your name",
+          "emailLabel": "Work email",
+          "emailPlaceholder": "you@company.com",
+          "phoneLabel": "Phone number",
+          "phonePlaceholder": "+1 (555) 000-0000",
+          "companyLabel": "Company Name",
+          "companyPlaceholder": "Company",
+          "servicesLabel": "Which services are you interested in?",
+          "services": [
+            {
+              "title": "Local SEO"
+            },
+            {
+              "title": "SEO"
+            },
+            {
+              "title": "Paid Ads"
+            },
+            {
+              "title": "Content Marketing"
+            },
+            {
+              "title": "Other"
+            }
+          ],
+          "helpLabel": "How can we help?",
+          "helpPlaceholder": "Tell us about your project or type a service.",
+          "privacyNotice": "By submitting this form, you agree that BrandStory Global may use your information to respond to your enquiry. See our Privacy Policy.",
+          "privacyPolicyLabel": "Privacy Policy",
+          "privacyPolicyUrl": "/privacy-policy",
+          "marketingConsentLabel": "Email me marketing insights and updates. I can unsubscribe anytime.",
+          "buttonLabel": "Open email draft",
+          "note": "Review and send the draft from your email app.",
+          "phoneNote": "You can also call +1 714 599 0207.",
+          "contactEmail": "contact@brandstoryglobal.com",
+          "contactPhone": "+1 714 599 0207",
+          "emailSubject": "Local SEO inquiry",
+          "openDelayMs": 12000
+        }
+      ]
+    }
+  ]
+}

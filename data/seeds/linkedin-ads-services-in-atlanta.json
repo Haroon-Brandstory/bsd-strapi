@@ -1,0 +1,2178 @@
+{
+  "locationPages": [
+    {
+      "pageTitle": "LinkedIn Ads Services in Atlanta",
+      "fullPath": "linkedin-ads-services-in-atlanta",
+      "seotitle": "LinkedIn Ads Services in Atlanta for B2B Leads",
+      "seodescription": "Reach Atlanta’s B2B buyers with LinkedIn Ads management, account-based targeting, qualified lead generation, and sales pipeline reporting.",
+      "sections": [
+        {
+          "__component": "hash.hash-hero",
+          "title": "LinkedIn Ads Services in Atlanta for",
+          "orangeText": "Qualified B2B Leads",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Atlanta's financial technology, enterprise software, and logistics businesses operate in markets where purchasing decisions involve multiple stakeholders. Our LinkedIn Ads services in Atlanta help you engage financial executives, technology buyers, and procurement leaders through account-based targeting, industry-specific advertising, and lead generation strategies aligned with your sales objectives."
+                }
+              ]
+            }
+          ],
+          "buttons": [
+            {
+              "buttonLabel": "Assess Your LinkedIn Ads",
+              "buttonUrl": "#consultation-details",
+              "variant": "primary"
+            },
+            {
+              "buttonLabel": "Explore Our LinkedIn Ads Approach",
+              "buttonUrl": "#services",
+              "variant": "outline"
+            }
+          ],
+          "consultationEyebrow": "LINKEDIN ADS AUDIT",
+          "consultationTitle": "Are Your Ads Reaching the Right Decision-Makers?",
+          "consultationDescription": "Share your target buyers and campaign objectives so we can identify gaps in audience targeting and lead generation.",
+          "consultationItems": [
+            {
+              "title": "Whether your campaigns reach relevant companies and purchasing teams."
+            },
+            {
+              "title": "Which audience and creative gaps affect lead quality."
+            },
+            {
+              "title": "Which conversion and tracking gaps limit sales opportunities."
+            }
+          ],
+          "consultationButtonLabel": "Request Your LinkedIn Ads Audit",
+          "consultationButtonUrl": "https://brandstoryglobal.com/contact-us",
+          "consultationNote": "You can also call +1 714 599 0207."
+        },
+        {
+          "__component": "hash.hash-stats",
+          "items": [
+            {
+              "value": "100+",
+              "label": "LinkedIn Ads Campaigns Managed"
+            },
+            {
+              "value": "$1M+",
+              "label": "LinkedIn Ad Spend Managed"
+            },
+            {
+              "value": "10K+",
+              "label": "B2B Leads Generated"
+            },
+            {
+              "value": "30%",
+              "label": "Reduction in Cost per Lead"
+            },
+            {
+              "value": "50+",
+              "label": "B2B Brands Supported"
+            },
+            {
+              "value": "10+",
+              "label": "Years of Paid Media Expertise"
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-seo-gaps",
+          "eyebrow": "THE B2B ADVERTISING GAP",
+          "title": "Your Ads Need to Reach Buyers, Not Just Professionals",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Atlanta businesses compete for enterprise customers across payments, logistics, technology, and professional services. Effective LinkedIn advertising connects specialized business offerings with the purchasing teams responsible for evaluating solutions and selecting suppliers."
+                }
+              ]
+            }
+          ],
+          "cards": [
+            {
+              "number": "01",
+              "title": "Campaigns Reach the Wrong Professionals",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Broad audience targeting can attract engagement from professionals who have limited influence over purchasing decisions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "02",
+              "title": "Complex Business Solutions Lose Their Value",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Generic advertising messages can overlook the technical capabilities, operational benefits, and industry expertise that differentiate your business."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "03",
+              "title": "Lead Volume Does Not Reflect Lead Quality",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Insufficient qualification criteria can generate inquiries from organizations that do not match your commercial requirements."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "04",
+              "title": "Advertising Results Stop at Form Submissions",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Clicks and conversion reports alone cannot explain whether campaigns generate sales-accepted leads, enterprise opportunities, or pipeline contribution."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-results",
+          "eyebrow": "INDUSTRY SPOTLIGHT",
+          "title": "Where LinkedIn Advertising Meets Atlanta's Enterprise Demand",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Targeted advertising for Atlanta industries with specialized products, complex purchasing decisions, and longer sales cycles. Market figures illustrate commercial opportunities, while case studies demonstrate related campaign experience."
+                }
+              ]
+            }
+          ],
+          "featuredEyebrow": "LOGISTICS & SUPPLY CHAIN",
+          "featuredTitle": "Turn Freight and Distribution Demand Into Enterprise Inquiries",
+          "featuredDescription": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Logistics companies need to communicate operational capabilities, freight coverage, and service reliability to professionals responsible for enterprise purchasing decisions."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "BrandStory implemented an integrated advertising strategy combining LinkedIn Ads, Google Search, and remarketing. Professional audience targeting and structured qualification forms helped attract more relevant enterprise inquiries."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "The campaign achieved 2.3× growth in enterprise inquiries while reducing the cost per qualified lead by 29%."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "link",
+                  "url": "https://brandstoryglobal.com/case-studies/2-3x-enterprise-logistics-enquiries",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "BrandStory – Generating 2.3× More Enterprise Logistics Enquiries"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "featuredButtonLabel": "Explore Enterprise Logistics Advertising Case Study",
+          "featuredButtonUrl": "https://brandstoryglobal.com/case-studies/2-3x-enterprise-logistics-enquiries",
+          "chartBars": [
+            {
+              "title": "Enterprise inquiries",
+              "multiplier": "2.3×",
+              "height": "57.5%"
+            },
+            {
+              "title": "Cost per qualified lead",
+              "multiplier": "0.71×",
+              "height": "17.75%"
+            }
+          ],
+          "chartBaselineLabel": "1× baseline",
+          "chartResultLabel": "Result",
+          "cards": [
+            {
+              "industry": "FINANCIAL TECHNOLOGY",
+              "metricLabel": "Growth in B2B Conversions",
+              "description": "Engage financial executives and institutional decision-makers through segmented professional audiences, trust-focused advertising, and qualification-led conversion journeys. BrandStory's B2B insurance campaign combined Meta and LinkedIn advertising to improve conversion performance.\n\nSource Title: BrandStory – B2B Insurance Lead Generation Case Study",
+              "buttonLabel": "Discuss Fintech LinkedIn Advertising",
+              "buttonUrl": "https://brandstoryglobal.com/case-study/b2b-insurance-lead-generation",
+              "metric": "2.9×"
+            },
+            {
+              "industry": "ADVANCED MANUFACTURING",
+              "metricLabel": "Growth in Qualified RFQs",
+              "description": "Reach engineering directors, plant managers, and procurement professionals through capability-focused advertising. BrandStory's industrial PPC campaign demonstrates how targeted messaging and conversion optimization can support qualified manufacturing inquiries.\n\nSource Title: BrandStory – Industrial PPC Lead Generation Case Study",
+              "buttonLabel": "Explore Manufacturing Advertising Strategies",
+              "buttonUrl": "https://brandstoryglobal.com/case-studies/industrial-ppc-lead-generation",
+              "metric": "2×"
+            },
+            {
+              "industry": "LIFE SCIENCES",
+              "metricLabel": "Evidence-Led Professional Advertising",
+              "description": "Connect with institutional buyers, research leaders, and healthcare technology professionals through educational LinkedIn campaigns highlighting scientific evidence, technical capabilities, and organizational applications.",
+              "buttonLabel": "Discuss Life Sciences LinkedIn Campaigns",
+              "buttonUrl": "#consultation-details"
+            },
+            {
+              "industry": "ENTERPRISE TECHNOLOGY",
+              "metricLabel": "Increase in LinkedIn Campaign CTR",
+              "description": "Engage CIOs, CTOs, and enterprise technology buyers through product demonstrations and application-focused advertising. BrandStory's SaaS product storytelling strategy simplified complex software capabilities through animated explainers deployed across LinkedIn campaigns and other digital touchpoints.\n\nSource Title: BrandStory – Technology & SaaS 2D Product Storytelling Case Study",
+              "buttonLabel": "Explore Enterprise Technology Advertising",
+              "buttonUrl": "https://brandstoryglobal.com/case-studies/technology-saas-2d-product-storytelling-positioning",
+              "metric": "36%"
+            },
+            {
+              "industry": "AEROSPACE & AVIATION",
+              "metricLabel": "Technical Capability Advertising",
+              "description": "Reach aviation operations executives, engineering specialists, and procurement leaders through capability-led LinkedIn advertising that communicates technical specifications, maintenance solutions, engineering expertise, and supplier suitability.",
+              "buttonLabel": "Discuss Aerospace LinkedIn Advertising",
+              "buttonUrl": "#consultation-details"
+            },
+            {
+              "industry": "CLEANTECH & ENERGY",
+              "metricLabel": "Commercial Application Advertising",
+              "description": "Engage sustainability directors, energy procurement teams, and facilities executives through LinkedIn campaigns communicating energy efficiency, operational applications, and technology adoption.",
+              "buttonLabel": "Explore Cleantech Advertising Opportunities",
+              "buttonUrl": "#consultation-details"
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-services",
+          "eyebrow": "WHAT WE DO",
+          "title": "LinkedIn Ads Services in Atlanta Built Around Enterprise Buying Decisions",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "In markets where purchasing decisions involve technical evaluation, financial approval, and supplier selection, reaching professional audiences is only part of the challenge. Our LinkedIn advertising approach combines account-based targeting, industry-specific creative, lead qualification, and commercial performance measurement."
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "title": "LinkedIn Ads Audits and Campaign Strategy",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We examine existing campaign structures, audience relevance, advertising creative, conversion tracking, and available lead quality data to identify performance gaps."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "For Atlanta businesses entering new B2B markets or improving existing campaigns, we prioritize opportunities aligned with their target organizations and commercial objectives."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "Build a Campaign Strategy Around Qualified Business Opportunities."
+            },
+            {
+              "title": "Professional Audience and Account-Based Targeting",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We identify relevant organizations and purchasing stakeholders using company characteristics, industries, job functions, seniority, and eligible Matched Audiences."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "From financial executives evaluating payment solutions to procurement leaders selecting logistics partners, we develop audience segments around specific purchasing responsibilities, complementing broader "
+                    },
+                    {
+                      "type": "link",
+                      "url": "https://brandstoryglobal.com/services/b2b-marketing",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "B2B marketing strategies"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "Reach the Organizations and Decision-Makers That Matter."
+            },
+            {
+              "title": "LinkedIn Ad Creative and Content Development",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We translate complex business offerings into advertising messages that address professional purchasing concerns through specialized "
+                    },
+                    {
+                      "type": "link",
+                      "url": "https://brandstoryglobal.com/services/content-marketing",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "content marketing"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Through Single Image Ads, Carousel Ads, Video Ads, Document Ads, and eligible Thought Leader Ads, we communicate technical capabilities, operational advantages, and industry expertise at different stages of buyer consideration."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "Turn Specialized Business Expertise Into Compelling Advertising."
+            },
+            {
+              "title": "B2B Lead Generation and Conversion Optimization",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We develop campaign offers, LinkedIn Lead Gen Forms, qualification questions, and landing page recommendations around your ideal customer profile."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Whether promoting enterprise software demonstrations, logistics consultations, or industrial capabilities guides, we focus on capturing inquiries that provide meaningful information for sales qualification."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "Generate Relevant Inquiries Your Sales Team Can Evaluate."
+            },
+            {
+              "title": "LinkedIn Retargeting and Demand Development",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We develop sequential advertising campaigns for eligible audiences that have previously engaged with your business."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "By introducing educational resources, technical evidence, case studies, and consultation offers at appropriate stages, we help businesses maintain professional visibility throughout longer enterprise purchasing cycles."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "Maintain Buyer Engagement Beyond the First Interaction."
+            },
+            {
+              "title": "Campaign Optimization and Sales Pipeline Measurement",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We evaluate advertising performance across audience engagement, conversion rates, qualified inquiries, and available sales progression data."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Using LinkedIn Campaign Manager, supported conversion tracking, and eligible CRM integrations, we identify improvements that connect campaign activity more closely with commercial objectives."
+                    }
+                  ]
+                }
+              ],
+              "outcome": "Connect LinkedIn Advertising With Measurable Business Outcomes."
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-search-intent",
+          "eyebrow": "CUSTOMER BUYING INTENT",
+          "title": "Influence the Decisions That Put Your Business on the Shortlist",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A financial executive evaluates commercial value. A technology director examines integration requirements. A logistics manager assesses supplier reliability. Our LinkedIn advertising strategies address these distinct purchasing priorities with relevant messages, supporting evidence, and conversion opportunities."
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "number": "01",
+              "title": "Establish Commercial Value for Executive Buyers",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Use executive briefings, business case content, and evidence-led advertising to demonstrate how your solutions address strategic priorities and organizational requirements."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "02",
+              "title": "Support Technical and Product Evaluation",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Present software integrations, engineering capabilities, security features, and implementation requirements through Document Ads, product videos, and technical resources."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "03",
+              "title": "Build Confidence Among Procurement Teams",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Communicate freight capacity, supplier credentials, operational reliability, and "
+                    },
+                    {
+                      "type": "link",
+                      "url": "https://brandstoryglobal.com/our-works",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "relevant case study evidence"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " to help procurement professionals evaluate your business."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "number": "04",
+              "title": "Convert Buyer Interest Into Commercial Conversations",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Introduce relevant consultations, product demonstrations, and capability assessments through sequential advertising and qualification-focused conversion journeys."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-process",
+          "eyebrow": "CAMPAIGN EXECUTION FRAMEWORK",
+          "title": "Building a LinkedIn Campaign Your Sales Team Can Work With",
+          "steps": [
+            {
+              "number": "01",
+              "title": "Diagnose Your Paid Acquisition Gaps",
+              "description": "Assess existing campaigns, audience relevance, conversion tracking, and available lead quality data."
+            },
+            {
+              "number": "02",
+              "title": "Identify Who Influences the Purchase",
+              "description": "Identify priority organizations, purchasing stakeholders, professional responsibilities, and decision-making requirements."
+            },
+            {
+              "number": "03",
+              "title": "Design Ads Around Commercial Relevance",
+              "description": "Develop audience segments, advertising messages, campaign offers, and lead qualification criteria."
+            },
+            {
+              "number": "04",
+              "title": "Activate Your Campaign Architecture",
+              "description": "Implement approved creative, configure targeting, and validate conversion tracking and lead capture."
+            },
+            {
+              "number": "05",
+              "title": "Refine Campaigns Using Sales Intelligence",
+              "description": "Evaluate professional engagement, qualified inquiries, sales feedback, and available pipeline data."
+            }
+          ],
+          "timelineLabel": "Your First Month of LinkedIn Campaign Activation",
+          "weeks": [
+            {
+              "label": "WEEK 1",
+              "title": "Commercial Audience Discovery",
+              "description": "Review existing advertising, competitor positioning, priority industries, target organizations, and purchasing audiences."
+            },
+            {
+              "label": "WEEK 2",
+              "title": "Buying Group and Message Architecture",
+              "description": "Build account-based audiences, role-specific advertising messages, campaign offers, and qualification requirements."
+            },
+            {
+              "label": "WEEK 3",
+              "title": "Media Activation and Conversion Readiness",
+              "description": "Configure LinkedIn campaigns, implement approved creative, validate conversion events, and test lead capture processes."
+            },
+            {
+              "label": "WEEK 4",
+              "title": "Early Demand Signals and Sales Alignment",
+              "description": "Evaluate initial audience delivery, creative engagement, conversion performance, and available sales feedback to prioritize improvements."
+            }
+          ],
+          "note": "By the end of the first month, aim for a validated campaign structure, an initial performance baseline, and a prioritized optimization roadmap. Implementation timing depends on account access, creative approvals, tracking readiness, and campaign delivery.",
+          "measurementEyebrow": "MEASUREMENT",
+          "measurementTitle": "What We Measure Beyond LinkedIn Ad Clicks and Impressions",
+          "measurementIntro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "LinkedIn advertising performance requires more than professional reach and engagement. We evaluate whether your campaigns reach relevant businesses, engage purchasing stakeholders, generate qualified inquiries, and contribute to measurable sales opportunities."
+                }
+              ]
+            }
+          ],
+          "measurementCaption": "What We Track and How It Informs Your Next LinkedIn Advertising Decision",
+          "measurementCol1": "Reporting area",
+          "measurementCol2": "What we measure",
+          "measurementCol3": "How we use it",
+          "measurements": [
+            {
+              "title": "Professional Audience Relevance",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Audience demographics, company industries, job functions, seniority, reach, and advertising frequency."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "How we use it",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Refine targeting to reach professionals and organizations aligned with your ideal customer profile."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Target Account Engagement",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Available company-level impressions, engagement signals, and interactions from priority organizations."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "How we use it",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Identify engaged accounts and opportunities to strengthen buying committee coverage."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Advertising Creative Performance",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Click-through rates, video engagement, document interactions, and performance across advertising variations."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "How we use it",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Determine which messages, formats, and industry-specific propositions resonate with professional buyers."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Conversion Performance",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Lead Gen Form completion rates, landing page conversions, conversion rates, and cost per lead."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "How we use it",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Identify conversion barriers and improve campaign offers, forms, and landing page experiences."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "B2B Lead Quality",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Company fit, purchasing responsibilities, qualified lead rates, and cost per qualified lead."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "How we use it",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Refine audience segments and qualification criteria to attract inquiries aligned with sales requirements."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Commercial and Pipeline Impact",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Sales-accepted leads, qualified demonstrations, opportunity creation, and attributable pipeline contribution."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "How we use it",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Connect advertising activity with measurable business outcomes where CRM data and attribution are available."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Optimization Priorities",
+              "points": [
+                {
+                  "title": "What we measure",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Audience gaps, creative fatigue, conversion drop-offs, tracking discrepancies, and sales feedback."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "How we use it",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Establish prioritized improvements and measurable objectives for the next reporting cycle."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-industries",
+          "eyebrow": "INDUSTRY LINKEDIN ADVERTISING",
+          "title": "LinkedIn Advertising Strategies for Atlanta's High-Growth Industries",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "The way businesses evaluate suppliers, technology platforms, and commercial services varies across industries. We develop LinkedIn advertising strategies around professional purchasing responsibilities, product complexity, decision-making cycles, and sales qualification requirements."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "BrandStory brings experience across 30+ industries, connecting audience research, paid advertising, creative development, conversion optimization, and performance analysis."
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "title": "Fintech & Payment Technology",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Industry Context: Georgia fintech companies generate more than $72 billion in annual revenue, according to Georgia Tech's Advanced Technology Development Center. Payment technology providers need to engage financial executives, compliance professionals, and technical stakeholders who evaluate security, settlement capabilities, and platform compatibility."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "LinkedIn Advertising Strategy: We develop account-based LinkedIn campaigns with separate messaging for CFOs, payment operations leaders, and technology executives. Executive briefings, Document Ads, and product demonstrations communicate commercial value and technical suitability throughout the purchasing journey."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Primary Performance Indicators: We measure engagement from relevant financial organizations, qualified consultation requests, and sales-accepted leads. These insights guide improvements to audience segmentation, advertising messages, and conversion offers."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Logistics & Supply Chain",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Industry Context: Atlanta's airport infrastructure, freight networks, and distribution facilities create opportunities for logistics providers serving regional, national, and international businesses. Purchasing teams evaluate delivery coverage, warehouse capacity, operational reliability, and fulfillment capabilities before selecting suppliers."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "LinkedIn Advertising Strategy: We target supply chain directors, procurement managers, warehouse executives, and transportation decision-makers through company-based audiences and professional filters. Capability guides, operational videos, and industry-specific advertising communicate service suitability to enterprise buyers."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Primary Performance Indicators: We evaluate qualified requests for quotations, procurement engagement, and inquiries that match operational service requirements. Available sales feedback helps refine targeting around organizations with relevant logistics needs."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Advanced Manufacturing",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Industry Context: Georgia's manufacturing ecosystem creates opportunities for industrial equipment suppliers, automation companies, engineering businesses, and specialized component manufacturers. Purchasing decisions often require both technical evaluation and commercial approval."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "LinkedIn Advertising Strategy: We develop LinkedIn campaigns that address engineering directors, plant managers, operations executives, and procurement specialists. Technical Document Ads, product demonstration videos, and capability-focused Carousel Ads communicate production specifications, equipment applications, and operational advantages."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Primary Performance Indicators: We measure technical resource engagement, qualified product inquiries, and requests for engineering consultations. Campaign insights help identify which industrial applications and professional audiences generate relevant purchasing interest."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Enterprise Technology & SaaS",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Industry Context: Atlanta's enterprise technology businesses compete for customers evaluating software platforms, automation tools, cloud infrastructure, and digital transformation solutions. Buyers often require evidence of integration capabilities, implementation requirements, and organizational suitability."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "LinkedIn Advertising Strategy: We develop sequential LinkedIn campaigns that introduce business use cases before presenting technical resources and product demonstrations. Separate audience segments address CIOs, CTOs, IT directors, and operational stakeholders according to their evaluation responsibilities."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Primary Performance Indicators: We track product demonstration requests, qualified trial registrations where applicable, and sales-accepted opportunities. Performance insights guide improvements to product positioning, audience segmentation, and demonstration conversion journeys."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Healthcare & HealthTech",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Industry Context: Metro Atlanta's healthcare institutions and health technology businesses create opportunities for providers of clinical software, medical equipment, workforce solutions, and healthcare operations services. Institutional buyers evaluate technical suitability, implementation requirements, and applicable compliance considerations."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "LinkedIn Advertising Strategy: We develop professional LinkedIn campaigns targeting healthcare administrators, clinical operations leaders, technology directors, and institutional procurement teams. Educational resources and evidence-led advertising communicate organizational benefits without relying on sensitive patient information."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Primary Performance Indicators: We evaluate qualified institutional inquiries, professional resource engagement, and healthcare technology consultation requests. Campaign improvements focus on organizational relevance, responsible messaging, and lead qualification."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cybersecurity",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Industry Context: Atlanta's financial institutions, technology companies, and enterprise businesses create demand for cybersecurity solutions that address data protection, infrastructure resilience, identity security, and regulatory requirements. Purchasing decisions frequently involve security specialists, IT leadership, and risk management teams."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "LinkedIn Advertising Strategy: We develop LinkedIn campaigns targeting CISOs, security directors, IT infrastructure leaders, and governance professionals. Security assessment offers, technical briefings, expert-led content, and educational Document Ads communicate solution capabilities without relying on exaggerated risk claims."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Primary Performance Indicators: We measure engagement from relevant security professionals, qualified assessment requests, and enterprise consultation opportunities. These findings help refine campaign messaging around specific security requirements and purchasing responsibilities."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Aerospace & Aviation",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Industry Context: Georgia's aviation and aerospace ecosystem supports engineering companies, maintenance providers, equipment manufacturers, and specialized technology suppliers. Professional buyers require detailed information about technical capabilities, operational reliability, and applicable industry standards."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "LinkedIn Advertising Strategy: We develop account-based LinkedIn campaigns targeting aviation operations executives, engineering directors, maintenance managers, and procurement professionals. Technical capability documents, product videos, and supplier-focused advertising support complex evaluation processes."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Primary Performance Indicators: We track engagement from priority aviation organizations, qualified technical inquiries, and supplier evaluation requests. Available commercial feedback helps identify which capabilities and audience segments attract relevant business opportunities."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Life Sciences",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Industry Context: Georgia's life sciences ecosystem creates opportunities for biotechnology companies, laboratory equipment suppliers, pharmaceutical service providers, and research technology businesses. Institutional buyers assess scientific evidence, product specifications, research applications, and applicable regulatory requirements."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "LinkedIn Advertising Strategy: We develop LinkedIn campaigns targeting laboratory directors, research leaders, biotechnology executives, and institutional procurement specialists. Educational Document Ads, research-focused content, and technical product demonstrations communicate specialized capabilities using approved supporting evidence."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Primary Performance Indicators: We evaluate scientific resource engagement, qualified product inquiries, and institutional consultation requests. Campaign refinements focus on professional audience relevance, evidence-led messaging, and appropriate conversion opportunities."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cleantech & Energy",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Industry Context: Metro Atlanta's clean technology and energy businesses serve organizations evaluating renewable energy systems, energy management platforms, sustainable infrastructure, and operational efficiency solutions. Purchasing stakeholders often balance technical feasibility with environmental and commercial objectives."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "LinkedIn Advertising Strategy: We develop LinkedIn campaigns targeting sustainability directors, energy procurement managers, facilities executives, and infrastructure decision-makers. Project capability guides, educational videos, and commercial application content communicate the practical value of clean technology solutions."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Primary Performance Indicators: We measure engagement from relevant organizations, qualified project assessment requests, and commercial consultation opportunities. These insights help prioritize advertising messages around energy efficiency, technology adoption, and organizational requirements."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-city",
+          "title": "LinkedIn Advertising for Atlanta Businesses Reaching Global Markets",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Our LinkedIn advertising strategies account for the markets you serve, the organizations you want to reach, and the purchasing responsibilities of domestic and international decision-makers. We align campaign targeting and messaging with Atlanta's regional strengths and global business connections."
+                }
+              ]
+            }
+          ],
+          "insights": [
+            {
+              "title": "60% of Georgia Fintech Companies Cluster in Metro Atlanta",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Develop segmented campaigns targeting payment executives, financial institutions, merchant service providers, and technology buyers. Tailor advertising messages around payment applications, business requirements, and platform capabilities."
+                    }
+                  ]
+                }
+              ],
+              "source": "Source: Georgia Tech – Advanced Technology Development Center, Fintech."
+            },
+            {
+              "title": "640,494 Metric Tons of Airport Cargo in 2025",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Reach freight forwarders, aviation logistics companies, supply chain executives, and international distribution partners through professional audience targeting. Communicate cargo handling capabilities, transportation coverage, and time-sensitive delivery solutions."
+                    }
+                  ]
+                }
+              ],
+              "source": "Source: Hartsfield-Jackson Atlanta International Airport Traffic Report, 2025."
+            },
+            {
+              "title": "$33.4 Billion in Metro-Area Goods Exports in 2024",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Develop market-specific LinkedIn campaigns targeting international distributors, wholesale buyers, procurement executives, and commercial partners. Adapt advertising messages around export capabilities, product availability, distribution requirements, and overseas market opportunities."
+                    }
+                  ]
+                }
+              ],
+              "source": "Source: Office of the United States Trade Representative."
+            },
+            {
+              "title": "$14.8 Billion in Foreign Direct Investment, 2020–2024",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Support international businesses entering or expanding within the U.S. market through account-based advertising, corporate awareness campaigns, and professional lead generation."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Develop messaging that communicates local operating capabilities, commercial partnerships, and service readiness. The figure covers 234 investment projects."
+                    }
+                  ]
+                }
+              ],
+              "source": "Source: Financial Times – fDi Markets, 2025."
+            }
+          ],
+          "boroughsEyebrow": "METRO ATLANTA BUSINESS MARKETS",
+          "boroughsTitle": "LinkedIn Ads Services Across Five Metro Atlanta Counties",
+          "boroughsIntro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Explore how our LinkedIn advertising strategies address county-level industry strengths, professional purchasing audiences, and regional business growth opportunities."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Campaign geography and audience availability depend on LinkedIn's supported targeting options and minimum audience requirements."
+                }
+              ]
+            }
+          ],
+          "boroughsAllLabel": "All Counties",
+          "boroughs": [
+            {
+              "title": "Fulton County",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Fulton's concentration of financial technology companies, corporate headquarters, and international businesses creates opportunities for enterprise account acquisition."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We develop account-based LinkedIn campaigns targeting financial executives, technology leaders, and corporate purchasing teams through executive briefings, industry-specific advertising, and qualified consultation offers."
+                    }
+                  ]
+                }
+              ],
+              "buttonLabel": "Discuss LinkedIn Advertising for Fulton County",
+              "buttonUrl": "https://brandstoryglobal.com/services/ppc-management/performance-marketing"
+            },
+            {
+              "title": "Cobb County",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Cobb's aerospace, defense, and advanced manufacturing sectors require advertising that communicates specialized technical capabilities."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We target engineering directors, operations executives, and procurement professionals through technical Document Ads, product demonstration videos, and supplier-focused campaigns that support complex purchasing decisions."
+                    }
+                  ]
+                }
+              ],
+              "buttonLabel": "Discuss LinkedIn Advertising for Cobb County",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "title": "Gwinnett County",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Gwinnett's technology, manufacturing, healthcare, and international business communities create opportunities for companies expanding into new commercial markets."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We develop industry-segmented LinkedIn campaigns using professional audience filters, product education, and market-specific lead generation offers to connect businesses with relevant purchasing organizations."
+                    }
+                  ]
+                }
+              ],
+              "buttonLabel": "Discuss LinkedIn Advertising for Gwinnett County",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "title": "DeKalb County",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "DeKalb's healthcare institutions, research organizations, life sciences companies, and commercial service providers operate in markets where professional credibility influences purchasing decisions."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We develop evidence-led LinkedIn campaigns targeting institutional buyers, research leaders, and healthcare administrators through educational resources, expert-led advertising, and specialized consultation offers."
+                    }
+                  ]
+                }
+              ],
+              "buttonLabel": "Discuss LinkedIn Advertising for DeKalb County",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            },
+            {
+              "title": "Clayton County",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Clayton's proximity to Hartsfield-Jackson Atlanta International Airport and major transportation corridors supports freight, warehousing, aviation, and distribution businesses."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We develop procurement-focused LinkedIn campaigns targeting supply chain directors, fleet managers, and logistics executives through operational capability advertising, service-specific offers, and qualification-focused lead generation."
+                    }
+                  ]
+                }
+              ],
+              "buttonLabel": "Discuss LinkedIn Advertising for Clayton County",
+              "buttonUrl": "https://brandstoryglobal.com/contact-us"
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-team-performance",
+          "title": "Advertising Expertise That Extends Beyond Lead Generation",
+          "para": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional audience targeting is most valuable when it improves the quality of business engagement and supports sales progression. Our integrated advertising experience demonstrates how audience relevance, qualification, and conversion strategy can contribute to commercial outcomes."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Proposed numerical targets — not verified historical results."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "link",
+                  "url": "https://brandstoryglobal.com/case-studies/2-3x-enterprise-logistics-enquiries",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "BrandStory – Generating 2.3× More Enterprise Logistics Enquiries"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "link",
+                  "url": "https://brandstoryglobal.com/case-studies/2-3x-enterprise-logistics-enquiries",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Explore Our B2B Advertising Results"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "cards": [
+            {
+              "title": "+38% Sales Lead Relevance",
+              "description": "Improving the suitability of inquiries for sales outreach."
+            },
+            {
+              "title": "+32% Procurement Engagement",
+              "description": "Strengthening engagement among procurement decision-makers."
+            },
+            {
+              "title": "+26% Lead-to-Pipeline Contribution",
+              "description": "Supporting stronger progression toward commercial opportunities."
+            },
+            {
+              "title": "+21% High-Intent Visitor Conversions",
+              "description": "Turning existing buyer interest into meaningful action."
+            }
+          ],
+          "footerText": "4 Commercial Performance Indicators. One Connected Acquisition Strategy.",
+          "footerNote": "Our LinkedIn Ads services in Atlanta connect professional audience targeting with conversion optimization and sales intelligence, helping businesses focus on the quality and commercial relevance of their advertising outcomes."
+        },
+        {
+          "__component": "hash.hash-team",
+          "eyebrow": "THE PEOPLE BEHIND YOUR CAMPAIGNS",
+          "title": "When LinkedIn Campaigns Stall, Every Specialist Has a Role",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "When LinkedIn campaigns reach unsuitable professionals, generate irrelevant inquiries, or fail to engage enterprise accounts, increasing advertising activity is not always the solution."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Our strategy, paid media, content, and analytics teams work together to identify and address the underlying problem."
+                }
+              ]
+            }
+          ],
+          "relayIntro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Choose a challenge to see how each specialist contributes to resolving it."
+                }
+              ]
+            }
+          ],
+          "scenarios": [
+            {
+              "label": "Irrelevant B2B Inquiries",
+              "steps": [
+                {
+                  "number": "01",
+                  "title": "Customer Fit Diagnosis",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Review ideal customer profiles, enterprise account requirements, and sales qualification criteria to identify audience mismatches."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "02",
+                  "title": "Professional Audience Refinement",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Refine company targeting, professional filters, seniority levels, and audience exclusions to improve campaign relevance."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "03",
+                  "title": "Qualification-First Messaging",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Develop qualification-focused advertising offers and form questions that reflect actual purchasing requirements."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "04",
+                  "title": "Sales Acceptance Analysis",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Compare campaign-generated inquiries with available CRM records and sales acceptance data."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "outcomeTitle": "What Successful Improvement Looks Like",
+              "outcomeText": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Evaluate qualified lead rates, company relevance, and sales acceptance. Prioritize improvements in commercial suitability rather than simply increasing form submissions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Low Target Account Engagement",
+              "steps": [
+                {
+                  "number": "01",
+                  "title": "Account Opportunity Mapping",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Identify priority organizations, purchasing committees, and the business requirements influencing enterprise decisions."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "02",
+                  "title": "Buying Committee Coverage",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Review account-based audience coverage, campaign delivery, advertising frequency, and professional segmentation."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "03",
+                  "title": "Stakeholder-Specific Creative",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Develop role-specific advertising messages addressing executive priorities, technical evaluation, and procurement requirements."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "04",
+                  "title": "Account Engagement Intelligence",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Assess available company-level engagement signals and performance differences across professional audience segments."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "outcomeTitle": "What Successful Improvement Looks Like",
+              "outcomeText": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Monitor engagement from priority organizations, audience relevance, and interactions with campaign resources. Use findings to improve account coverage and advertising messages."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Clicks Without Conversions",
+              "steps": [
+                {
+                  "number": "01",
+                  "title": "Offer and Buyer Readiness Assessment",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Evaluate whether campaign offers match buyer readiness, purchasing requirements, and the complexity of your business solutions."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "02",
+                  "title": "Media Response Diagnostics",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Identify audience segments, advertising formats, and creative variations generating relevant engagement without conversions."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "03",
+                  "title": "Conversion Journey Refinement",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Refine landing page messaging, calls to action, Lead Gen Forms, and supporting information to reduce conversion friction."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "04",
+                  "title": "Conversion Friction Analysis",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Validate conversion tracking and examine form completion rates, landing page behavior, and conversion drop-offs."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "outcomeTitle": "What Successful Improvement Looks Like",
+              "outcomeText": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Compare conversion rates, form completion rates, and qualified inquiry volumes against the established baseline while maintaining lead relevance."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Leads Without Pipeline Progress",
+              "steps": [
+                {
+                  "number": "01",
+                  "title": "Sales Journey Assessment",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Review purchasing cycles, sales qualification requirements, and the information prospects need before entering commercial discussions."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "02",
+                  "title": "Sequential Demand Development",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Develop sequential campaigns and eligible retargeting audiences that support longer enterprise evaluation processes."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "03",
+                  "title": "Decision-Support Content",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Create case study advertising, technical resources, and consultation offers that address unresolved purchasing considerations."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "number": "04",
+                  "title": "Opportunity Progression Analysis",
+                  "description": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Examine available CRM data, sales-accepted leads, meeting conversions, and opportunity progression."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "outcomeTitle": "What Successful Improvement Looks Like",
+              "outcomeText": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Evaluate whether qualified inquiries progress toward meaningful sales conversations and commercial opportunities. Refine campaigns using available sales feedback rather than relying on advertising metrics alone."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-google-reviews",
+          "ratingValue": "4.0",
+          "ratingLabel": "Google Reviews · Brandstory Solutions Pvt. Ltd.",
+          "reviewsCount": "112 Client reviews",
+          "reviews": [
+            {
+              "quote": "Had a good experience working with BrandStory. The team was responsive, understood what we were looking for, and communicated clearly throughout the process. They were helpful with digital marketing and SEO requirements, and overall the experience was smooth. Would recommend them to businesses looking for digital marketing support.",
+              "author": "Yashwanth",
+              "sourceLabel": "2 months ago · 5/5"
+            },
+            {
+              "quote": "After going through multiple agencies, I chose BrandStory and they proved to be the best website development company in Bangalore. They are affordable, responsive and extremely professional from day one. Within two months, our organic traffic went up by 35% and conversion rates improved noticeably. Great job by a knowledgeable and supportive team.",
+              "author": "AJEET KUMAR PAL",
+              "sourceLabel": "a year ago · 5/5"
+            },
+            {
+              "quote": "BrandStory understands our specific eCommerce needs. Their web development services Bangalore, combine technical expertise with customer-friendly support. Big thanks to Raj, the manager, who kept communication clear and valued our satisfaction. The site loads fast, handles payment integration seamlessly, and we’ve already received positive feedback from our customers.",
+              "author": "Anchal Yadav",
+              "sourceLabel": "a year ago · 4/5"
+            },
+            {
+              "quote": "BrandStory stands out as the top website development company in Bangalore. Their service is responsive, affordable and highly skilled. Raj patiently guided us throughout the project and he made sure that we understood how to manage the backend. Currently, our website is not only faster but also much more user friendly.",
+              "author": "Namadev R",
+              "sourceLabel": "a year ago · 5/5"
+            },
+            {
+              "quote": "We recently worked with BrandStory and had a fantastic experience. From start to finish, the entire process was smooth and professional. The team is skilled, responsive, and truly cares about delivering quality work. They kept us updated, met all deadlines, and took our feedback seriously. It never felt like just another project to them because they really went the extra mile. If you're looking for one of the best software and web development companies in Bangalore, I highly recommend BrandStory!",
+              "author": "Prakash Subramanian",
+              "sourceLabel": "a year ago · 5/5"
+            }
+          ],
+          "ctaTitle": "Reach the Buyers Behind Your Next Business Opportunity",
+          "ctaDescription": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Identify gaps in professional audience targeting, discover opportunities to engage priority accounts, and understand where your Atlanta LinkedIn advertising strategy can improve lead quality."
+                }
+              ]
+            }
+          ],
+          "ctaButtonLabel": "Discuss Your LinkedIn Growth Strategy",
+          "ctaButtonUrl": "https://brandstoryglobal.com/contact-us"
+        },
+        {
+          "__component": "hash.hash-pricing",
+          "eyebrow": "CAMPAIGN PLANNING & SCOPE",
+          "title": "Build Your LinkedIn Campaign Around the Right Commercial Priorities",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A payment technology provider targeting financial institutions needs a different campaign strategy than a logistics company pursuing enterprise distribution contracts."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We define your LinkedIn advertising scope around target accounts, purchasing audiences, creative requirements, conversion journeys, and sales objectives."
+                }
+              ]
+            }
+          ],
+          "buttonLabel": "Get Your LinkedIn Campaign Plan",
+          "buttonUrl": "#consultation-details"
+        },
+        {
+          "__component": "hash.hash-consultation",
+          "eyebrow": "DEFINE YOUR NEXT CAMPAIGN",
+          "title": "Which Business Relationships Should Your LinkedIn Ads Open?",
+          "intro": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Whether introducing a payment platform, expanding your distribution network, or competing for enterprise software contracts, your LinkedIn advertising strategy should support a defined commercial objective."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Let's identify the organizations you need to reach, the purchasing decisions you want to influence, and what it takes to get started."
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "title": "Choose the Accounts Worth Pursuing",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Define the products, services, target organizations, and commercial markets that your LinkedIn campaigns should support during the initial phase."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Examine Your Advertising Infrastructure",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Review existing advertising accounts, audience data, creative assets, landing pages, and conversion tracking to establish what is available and what needs development."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Give Decision-Makers a Reason to Engage",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Identify the technical capabilities, industry expertise, and verified business outcomes that distinguish your offerings from competing providers. Translate these strengths into relevant advertising messages."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Connect Media Execution With Sales Qualification",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Agree on audience segments, advertising formats, lead qualification criteria, and internal responsibilities so campaign execution supports your sales team's requirements."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Agree on What Commercial Progress Looks Like",
+              "description": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Establish realistic timelines, relevant performance indicators, and lead quality benchmarks. Agree on how campaign progress, sales acceptance, and attributable business opportunities will be evaluated."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "buttonLabel": "Discuss Your LinkedIn Growth Priorities",
+          "buttonUrl": "https://brandstoryglobal.com/contact-us"
+        },
+        {
+          "__component": "hash.hash-faq",
+          "eyebrow": "FAQ",
+          "title": "Common Questions About LinkedIn Ads Services in Atlanta",
+          "items": [
+            {
+              "question": "How can LinkedIn Ads services in Atlanta help B2B companies generate qualified leads?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "LinkedIn advertising helps businesses reach professionals based on company characteristics, job functions, industries, and seniority. Atlanta's fintech, logistics, manufacturing, and technology companies can combine targeted advertising with relevant campaign offers and lead qualification criteria to attract inquiries aligned with their sales objectives."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "Can LinkedIn Ads target specific companies and decision-makers in Atlanta?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Yes. LinkedIn supports company-based targeting, professional audience filters, and eligible Matched Audiences. Businesses can combine supported geographic targeting with company names, job functions, and seniority levels to reach relevant purchasing stakeholders, subject to audience size and platform requirements."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "How is LinkedIn advertising different from Google Ads for B2B lead generation?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Google Ads can capture buyers actively searching for products or services, while LinkedIn Ads can reach professionals based on their business roles and organizational characteristics. LinkedIn is particularly useful for account-based marketing, enterprise demand generation, and engaging multiple stakeholders throughout longer purchasing cycles."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "Can you improve existing LinkedIn advertising campaigns without starting over?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Yes. Existing campaigns can be evaluated for audience relevance, creative performance, conversion tracking, and lead quality. Effective campaign elements can be retained while underperforming audience segments, advertising messages, and conversion journeys are refined based on available performance data."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "How long does it take to evaluate LinkedIn advertising performance?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Initial campaign delivery and engagement can be assessed during the first few weeks. Evaluating qualified lead generation and sales pipeline contribution may require a longer period, depending on audience size, conversion volume, campaign objectives, and the complexity of your B2B purchasing cycle."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "Can LinkedIn advertising help Atlanta businesses reach national and international buyers?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Yes. Atlanta businesses can use supported geographic and professional targeting options to reach domestic and international purchasing audiences. This is particularly relevant for logistics providers, payment technology companies, manufacturers, and enterprise software businesses expanding into new commercial markets."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "question": "How do you measure whether LinkedIn Ads generate genuine sales opportunities?",
+              "answer": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "We evaluate qualified inquiries, company relevance, sales-accepted leads, demonstration requests, and opportunity progression using available campaign and CRM data. Where reliable attribution is available, these insights help connect advertising activity with commercial outcomes. Specific lead volumes or sales results cannot be guaranteed."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "hash.hash-closing-cta",
+          "title": "Be in Front of the Decision-Makers Behind Your Next Enterprise Opportunity",
+          "description": "Whether buyers are evaluating payment platforms, selecting logistics partners, or investing in enterprise technology, reach the professionals who influence purchasing decisions with relevant advertising, credible business evidence, and meaningful opportunities to engage.",
+          "buttonLabel": "Build Your LinkedIn Advertising Strategy",
+          "buttonUrl": "https://brandstoryglobal.com/contact-us"
+        },
+        {
+          "__component": "hash.hash-contact-popup",
+          "eyebrow": "BRANDSTORY GLOBAL",
+          "title": "Tell us what you want LinkedIn Ads to achieve",
+          "description": "Share your website and top priority so our team can focus on the Atlanta buyer questions that matter to your business.",
+          "nameLabel": "Name",
+          "namePlaceholder": "Your name",
+          "emailLabel": "Work email",
+          "emailPlaceholder": "you@company.com",
+          "phoneLabel": "Phone number",
+          "phonePlaceholder": "+1 (555) 000-0000",
+          "companyLabel": "Company Name",
+          "companyPlaceholder": "Company",
+          "servicesLabel": "Which services are you interested in?",
+          "services": [
+            {
+              "title": "LinkedIn Ads"
+            },
+            {
+              "title": "Paid Ads"
+            },
+            {
+              "title": "SEO"
+            },
+            {
+              "title": "Content Marketing"
+            },
+            {
+              "title": "Other"
+            }
+          ],
+          "helpLabel": "How can we help?",
+          "helpPlaceholder": "Tell us about your project or type a service.",
+          "privacyNotice": "By submitting this form, you agree that BrandStory Global may use your information to respond to your enquiry. See our Privacy Policy.",
+          "privacyPolicyLabel": "Privacy Policy",
+          "privacyPolicyUrl": "/privacy-policy",
+          "marketingConsentLabel": "Email me marketing insights and updates. I can unsubscribe anytime.",
+          "buttonLabel": "Open email draft",
+          "note": "Review and send the draft from your email app.",
+          "phoneNote": "You can also call +1 714 599 0207.",
+          "contactEmail": "contact@brandstoryglobal.com",
+          "contactPhone": "+1 714 599 0207",
+          "emailSubject": "LinkedIn Ads inquiry",
+          "openDelayMs": 12000
+        }
+      ]
+    }
+  ]
+}
