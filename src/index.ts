@@ -14,12 +14,30 @@ const SHOULD_RUN_CONTENT_SEED = process.env.RUN_CONTENT_SEED === 'true';
 
 /** Only the files for the current seed run. Older files stay in data/seeds but are not re-run. */
 const LOCATION_SEED_FILES = [
-  'data/seeds/aeo-services-atlanta.json',
+  'data/seeds/geo-services-denver.json',
+  'data/seeds/geo-services-atlanta.json',
+  'data/seeds/geo-services-miami.json',
+  'data/seeds/geo-services-phoenix.json',
+  'data/seeds/geo-services-washington.json',
+  'data/seeds/ppc-management-services-in-atlanta.json',
+  'data/seeds/ppc-management-services-in-denver.json',
+  'data/seeds/ppc-management-services-in-miami.json',
+  'data/seeds/ppc-management-services-in-phoenix.json',
+  'data/seeds/ppc-management-services-in-washington.json',
 ];
 
 /** Overwrite existing by fullPath. Empty this again once the prod seed run is verified. */
 const LOCATION_UPSERT_FILES = new Set<string>([
-  'data/seeds/aeo-services-atlanta.json',
+  'data/seeds/geo-services-denver.json',
+  'data/seeds/geo-services-atlanta.json',
+  'data/seeds/geo-services-miami.json',
+  'data/seeds/geo-services-phoenix.json',
+  'data/seeds/geo-services-washington.json',
+  'data/seeds/ppc-management-services-in-atlanta.json',
+  'data/seeds/ppc-management-services-in-denver.json',
+  'data/seeds/ppc-management-services-in-miami.json',
+  'data/seeds/ppc-management-services-in-phoenix.json',
+  'data/seeds/ppc-management-services-in-washington.json',
 ]);
 
 /** Blog seed files (create-only unless listed in BLOG_UPSERT_FILES). */
